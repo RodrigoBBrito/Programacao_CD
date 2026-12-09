@@ -124,3 +124,9 @@ SUGGESTED TIMELINE
 - Dec 17-19: Member 4 integrates everything into GroupXX_PDS_2627.ipynb; full team QA review.
 - Dec 20-21: Final start-to-finish run and submission of GroupXX_PDS_2627.zip before Dec 21, 18:00.
 - Pre-Defense: Submit presentation 2 days before defense and run full team Q&A rehearsal.
+
+
+pessoa 1 - Carmo
+pessoa 2 - Calado
+pessoa 3 - Carolina
+pessoa 4 - Brito
