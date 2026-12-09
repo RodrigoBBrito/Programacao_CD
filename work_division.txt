@@ -1,0 +1,126 @@
+PROGRAMMING FOR DATA SCIENCE 2026/2027 - GROUP PROJECT
+"What makes a music artist successful?"
+4-MEMBER WORK DIVISION
+======================================================================
+
+DEADLINES & KEY RULES
+- Notebook Submission Deadline: December 21st, 18:00
+  File naming: GroupXX_PDS_2627.ipynb / GroupXX_PDS_2627.zip
+- Presentation Deadline: 2 days before the defense
+  File naming: GroupXX_PDS_2627.pptx (or .pdf, .mp4, etc.)
+- GitHub Bonus (+0.5v): Include a working, public GitHub repository link used during development.
+- Notebook Header: Must begin with a Markdown cell listing all group members' names and student numbers, plus package versions used.
+- Defense: Mandatory in-person (10-min presentation + 30-min technical Q&A). All 4 members must understand the entire project.
+
+======================================================================
+MEMBER 1 - Data Cleaning, Quality Audit & Core Questions (4.1 Q1-Q3 + Repo Setup)
+======================================================================
+Name: _______________________   Student Number: ____________
+
+Responsibilities:
+1. Data Wrangling & Quality Audit (4.1 Q1):
+   - Inspect duplicates, missing values, data types, and consistency checks
+     (Total Streams = Solo + Collaborative; Total Streams = Lead + Feature).
+   - Handle and justify every data quality issue found.
+   - Export canonical cleaned dataset (artist_streams_clean.csv) early for the team.
+
+2. Core Descriptive Questions (4.1 Q2 & Q3):
+   - Q2a: Total number of unique artists and number of Pop artists.
+   - Q2b: Most common primary genre and count of artists.
+   - Q2c: Most common country of origin and count of artists.
+   - Q2d: Top 3 most common primary languages + supporting plot.
+   - Q3a: How many days ago were the most recent and oldest updates (exact day, month, year).
+   - Q3b: Identify artists with out-of-date stream counts (last update before end of 2025).
+
+3. Project Infrastructure (+0.5v Bonus):
+   - Set up the shared public GitHub repository.
+   - Create the base notebook template (names/student numbers header + package versions cell).
+
+======================================================================
+MEMBER 2 - Deep EDA, Collaboration & Career Insights + Feature Engineering (4.1 Q4-Q5 + 4.3 Prep)
+======================================================================
+Name: _______________________   Student Number: ____________
+
+Responsibilities:
+1. Analytical Questions (4.1 Q4):
+   - Q4a: Analyze how career length impacts total streams, draw conclusions, and create a visualization.
+   - Q4b: Identify the top 5 artists benefiting most from collaborations (largest % of streams
+     coming from collaborations) + supporting visualization.
+
+2. Three Additional Insights (4.1 Q5):
+   - Uncover 3 meaningful, non-surface-level insights from the dataset (e.g., Solo vs. Group
+     dynamics, Lead vs. Feature patterns by genre, language/region concentration, debut-era trends).
+   - Support each insight with clear visual elements.
+
+3. Feature Engineering for Section 4.3:
+   - Create new relevant variables from the cleaned dataset (e.g., Streams per Active Year,
+     Collaboration Dependency Ratio, Lead Dominance Ratio, Artist Career Score).
+   - Share engineered features with Member 4 for the Data Science in Action phase.
+
+======================================================================
+MEMBER 3 - Wikipedia Web Scraping & Interactive World Maps (4.2 Full Advanced Topic)
+======================================================================
+Name: _______________________   Student Number: ____________
+
+Responsibilities:
+1. Wikipedia Web Scraping (4.2.1):
+   - Starting strictly from https://en.wikipedia.org/wiki/Main_Page, extract each artist's
+     birthplace or origin, then extract the geographic coordinates of those locations.
+   - Maximize coverage and matching accuracy (handle redirects, disambiguation pages,
+     Solo "Born" vs. Group "Origin" infobox fields).
+   - Save scraped and verified results to artists_geo.csv (to include in the final zip).
+
+2. Interactive World Maps (4.2.2):
+   - Map 1 (World Map): Each marker represents an artist, sized by total streams.
+     Hover/click must show:
+       * Artist's name
+       * Birthplace or origin
+       * Total number of streams
+       * % of solo streams and % of collaborative streams
+   - Map 2 (Density World Map): Showcases global distribution of streams based on
+     artist birthplace or origin.
+   - Originality Enhancements: Add interactive features/filters (e.g., by genre or language)
+     and polished styling to maximize the Advanced Topic score.
+
+======================================================================
+MEMBER 4 - Data Science in Action, Final Notebook Integration & Presentation Lead (4.3 + Deliverables)
+======================================================================
+Name: _______________________   Student Number: ____________
+
+Responsibilities:
+1. Data Science in Action (4.3):
+   - Build the core original project deliverable combining the cleaned dataset,
+     Member 2's engineered features, and Member 3's geospatial data.
+   - Examples: Stream Count Prediction System (ML model + evaluation + explainability)
+     OR Interactive Insights Dashboard / Artist Comparison Tool.
+
+2. Final Notebook Assembly & Quality Assurance (Notebook Quality - 3v):
+   - Merge all 4 parts into the final GroupXX_PDS_2627.ipynb.
+   - Ensure cohesive structure, clear Markdown explanations, proper citations, and
+     printed package versions.
+   - Comment out lengthy web scraping cells (loading saved artists_geo.csv instead)
+     and verify the notebook runs from start to finish without errors.
+   - Package the final submission zip (notebook + all required CSVs).
+
+3. Presentation Coordination (Presentation - 1v):
+   - Create the slide deck template (GroupXX_PDS_2627.pptx) and unify everyone's
+     key charts and conclusions into a 10-minute presentation.
+
+======================================================================
+SHARED RESPONSIBILITIES (ALL 4 MEMBERS)
+======================================================================
+- Commit work regularly to the shared public GitHub repository.
+- Write clean, readable, well-commented code and Markdown explanations for your section.
+- Prepare and present ~2.5 minutes each during the 10-minute defense presentation.
+- Review and understand all 4 parts before the technical defense.
+
+======================================================================
+SUGGESTED TIMELINE
+======================================================================
+- Dec 9-11:  Member 1 finishes cleaning & exports artist_streams_clean.csv + GitHub setup.
+             Members 2, 3, and 4 prototype in parallel on the raw CSV.
+- Dec 12-16: Core parallel execution. Member 2 shares engineered features and Member 3
+             shares artists_geo.csv with Member 4 by Dec 16.
+- Dec 17-19: Member 4 integrates everything into GroupXX_PDS_2627.ipynb; full team QA review.
+- Dec 20-21: Final start-to-finish run and submission of GroupXX_PDS_2627.zip before Dec 21, 18:00.
+- Pre-Defense: Submit presentation 2 days before defense and run full team Q&A rehearsal.
