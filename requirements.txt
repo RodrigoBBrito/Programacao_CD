@@ -12,3 +12,4 @@ lxml
 geopy
 scikit-learn
 shap
+scipy
