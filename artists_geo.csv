@@ -1,0 +1,501 @@
+Artist ID,Artist Name,Artist Type,Wiki_Artist_URL,Birthplace_Origin,Wiki_Location_URL,Latitude,Longitude,Status
+0,Drake,Solo,https://en.wikipedia.org/wiki/Drake_(musician),"Toronto, Ontario, Canada",https://en.wikipedia.org/wiki/Toronto,43.6525,-79.38167,OK
+1,Taylor Swift,Solo,https://en.wikipedia.org/wiki/Taylor_Swift,"West Reading, Pennsylvania, US","https://en.wikipedia.org/wiki/West_Reading,_Pennsylvania",40.33417,-75.94667,OK
+2,Bad Bunny,Solo,https://en.wikipedia.org/wiki/Bad_Bunny,"Bayamón, Puerto Rico","https://en.wikipedia.org/wiki/Bayam%C3%B3n,_Puerto_Rico",18.38,-66.16333,OK
+3,The Weeknd,Solo,https://en.wikipedia.org/wiki/The_Weeknd,"Metropolitan Toronto, Ontario, Canada",https://en.wikipedia.org/wiki/Metropolitan_Toronto,43.7072,-79.3805,OK
+4,Justin Bieber,Solo,https://en.wikipedia.org/wiki/Justin_Bieber,"London, Ontario, Canada","https://en.wikipedia.org/wiki/London,_Ontario",42.985,-81.24528,OK
+5,Ariana Grande,Solo,https://en.wikipedia.org/wiki/Ariana_Grande,"Boca Raton, Florida, U.S.","https://en.wikipedia.org/wiki/Boca_Raton,_Florida",26.37778,-80.11389,OK
+6,Travis Scott,Solo,https://en.wikipedia.org/wiki/Travis_Scott,"Houston, Texas, U.S.",https://en.wikipedia.org/wiki/Houston,29.75667,-95.36528,OK
+7,Kanye West,Solo,https://en.wikipedia.org/wiki/Kanye_West,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+8,Ed Sheeran,Solo,https://en.wikipedia.org/wiki/Ed_Sheeran,"Halifax, West Yorkshire, England","https://en.wikipedia.org/wiki/Halifax,_West_Yorkshire",53.725,-1.863,OK
+9,Eminem,Solo,https://en.wikipedia.org/wiki/Eminem,"St. Joseph, Missouri, U.S.","https://en.wikipedia.org/wiki/St._Joseph,_Missouri",39.75806,-94.83667,OK
+10,Rihanna,Solo,https://en.wikipedia.org/wiki/Rihanna,"Saint Michael, Barbados","https://en.wikipedia.org/wiki/Saint_Michael,_Barbados",13.11806,-59.60306,OK
+11,Billie Eilish,Solo,https://en.wikipedia.org/wiki/Billie_Eilish,"Los Angeles, California, US",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+12,Bruno Mars,Solo,https://en.wikipedia.org/wiki/Bruno_Mars,"Honolulu, Hawaii, U.S.",https://en.wikipedia.org/wiki/Honolulu,21.3,-157.85,OK
+13,Kendrick Lamar,Solo,https://en.wikipedia.org/wiki/Kendrick_Lamar,"Compton, California, U.S.","https://en.wikipedia.org/wiki/Compton,_California",33.89667,-118.225,OK
+14,Post Malone,Solo,https://en.wikipedia.org/wiki/Post_Malone,"Syracuse, New York, U.S.","https://en.wikipedia.org/wiki/Syracuse,_New_York",43.04694,-76.14444,OK
+15,J Balvin,Solo,https://en.wikipedia.org/wiki/J_Balvin,"Medellín, Antioquia, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+16,Future,Solo,https://en.wikipedia.org/wiki/Future_(rapper),"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+17,BTS,Group,https://en.wikipedia.org/wiki/BTS,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+18,Ozuna,Solo,https://en.wikipedia.org/wiki/Ozuna,"San Juan, Puerto Rico","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",18.40639,-66.06389,OK
+19,Coldplay,Group,https://en.wikipedia.org/wiki/Coldplay,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+20,Juice WRLD,Solo,https://en.wikipedia.org/wiki/Juice_WRLD,"Chicago, Illinois, U.S.",https://en.wikipedia.org/wiki/Chicago,41.88194,-87.62778,OK
+21,Chris Brown,Solo,https://en.wikipedia.org/wiki/Chris_Brown,"Tappahannock, Virginia, U.S.","https://en.wikipedia.org/wiki/Tappahannock,_Virginia",37.92222,-76.86306,OK
+22,Nicki Minaj,Solo,https://en.wikipedia.org/wiki/Nicki_Minaj,"Port of Spain, Trinidad and Tobago",https://en.wikipedia.org/wiki/Port_of_Spain,10.667,-61.517,OK
+23,Lana Del Rey,Solo,https://en.wikipedia.org/wiki/Lana_Del_Rey,"Manhattan, New York, US","https://en.wikipedia.org/wiki/Manhattan,_New_York",40.7127,-74.0059,OK
+24,David Guetta,Solo,https://en.wikipedia.org/wiki/David_Guetta,"Paris, France",https://en.wikipedia.org/wiki/Paris,48.8567,2.3522,OK
+25,Dua Lipa,Solo,https://en.wikipedia.org/wiki/Dua_Lipa,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+26,Daddy Yankee,Solo,https://en.wikipedia.org/wiki/Daddy_Yankee,"San Juan, Puerto Rico","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",18.40639,-66.06389,OK
+27,Rauw Alejandro,Solo,https://en.wikipedia.org/wiki/Rauw_Alejandro,"San Juan, Puerto Rico","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",18.40639,-66.06389,OK
+28,Anuel AA,Solo,https://en.wikipedia.org/wiki/Anuel_AA,"Carolina, Puerto Rico","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico",18.40611,-65.96722,OK
+29,XXXTENTACION,Solo,https://en.wikipedia.org/wiki/XXXTENTACION,"Plantation, Florida, U.S.","https://en.wikipedia.org/wiki/Plantation,_Florida",26.12444,-80.24944,OK
+30,Imagine Dragons,Group,https://en.wikipedia.org/wiki/Imagine_Dragons,"Las Vegas, Nevada, U.S.",https://en.wikipedia.org/wiki/Las_Vegas,36.16917,-115.14056,OK
+31,Lil Wayne,Solo,https://en.wikipedia.org/wiki/Lil_Wayne,"New Orleans, Louisiana, U.S.",https://en.wikipedia.org/wiki/New_Orleans,29.9761,-90.0783,OK
+32,21 Savage,Solo,https://en.wikipedia.org/wiki/21_Savage,"Plaistow, London, England","https://en.wikipedia.org/wiki/Plaistow,_Newham",51.5243,0.0245,OK
+33,SZA,Solo,https://en.wikipedia.org/wiki/SZA,"St. Louis, Missouri, US",https://en.wikipedia.org/wiki/St._Louis,38.62722,-90.19778,OK
+34,Arijit Singh,Solo,https://en.wikipedia.org/wiki/Arijit_Singh,"Jiaganj, West Bengal, India",https://en.wikipedia.org/wiki/Jiaganj_Azimganj,24.23,88.27,OK
+35,Lady Gaga,Solo,https://en.wikipedia.org/wiki/Lady_Gaga,"New York City, US","https://en.wikipedia.org/wiki/New_York_City,_US",40.7128,-74.0061,OK
+36,KAROL G,Solo,https://en.wikipedia.org/wiki/Karol_G,"Medellín, Antioquia, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+37,Lil Baby,Solo,https://en.wikipedia.org/wiki/Lil_Baby,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+38,Maroon 5,Group,https://en.wikipedia.org/wiki/Maroon_5,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+39,Khalid,Solo,https://en.wikipedia.org/wiki/Khalid_(singer),"Fort Stewart, Georgia, U.S.","https://en.wikipedia.org/wiki/Fort_Stewart,_Georgia",31.88,-81.6075,OK
+40,Beyoncé,Solo,https://en.wikipedia.org/wiki/Beyonc%C3%A9,"Houston, Texas, US",https://en.wikipedia.org/wiki/Houston,29.75667,-95.36528,OK
+41,Maluma,Solo,https://en.wikipedia.org/wiki/Maluma,"Medellín, Antioquia, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+42,Feid,Solo,https://en.wikipedia.org/wiki/Feid,"Medellín, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+43,Calvin Harris,Solo,https://en.wikipedia.org/wiki/Calvin_Harris,"Dumfries, Scotland",https://en.wikipedia.org/wiki/Dumfries,55.07,-3.603,OK
+44,Myke Towers,Solo,https://en.wikipedia.org/wiki/Myke_Towers,"Río Piedras, Puerto Rico","https://en.wikipedia.org/wiki/R%C3%ADo_Piedras,_Puerto_Rico",18.39556,-66.04583,OK
+45,Linkin Park,Group,https://en.wikipedia.org/wiki/Linkin_Park,"Agoura Hills, California, U.S.","https://en.wikipedia.org/wiki/Agoura_Hills,_California",34.15333,-118.76167,OK
+46,Peso Pluma,Solo,https://en.wikipedia.org/wiki/Peso_Pluma,"Zapopan, Jalisco, Mexico",https://en.wikipedia.org/wiki/Zapopan,20.717,-103.4,OK
+47,J. Cole,Solo,https://en.wikipedia.org/wiki/J._Cole,"Frankfurt, West Germany",https://en.wikipedia.org/wiki/Frankfurt,50.11056,8.68222,OK
+48,Lil Uzi Vert,Solo,https://en.wikipedia.org/wiki/Lil_Uzi_Vert,"Philadelphia, Pennsylvania, US",https://en.wikipedia.org/wiki/Philadelphia,39.9528,-75.1636,OK
+49,Sia,Solo,https://en.wikipedia.org/wiki/Sia,"Adelaide, South Australia",https://en.wikipedia.org/wiki/Adelaide,-34.9275,138.6,OK
+50,Doja Cat,Solo,https://en.wikipedia.org/wiki/Doja_Cat,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+51,Shakira,Solo,https://en.wikipedia.org/wiki/Shakira,"Barranquilla, Atlántico, Colombia",https://en.wikipedia.org/wiki/Barranquilla,10.98333,-74.80194,OK
+52,Morgan Wallen,Solo,https://en.wikipedia.org/wiki/Morgan_Wallen,"Sneedville, Tennessee, U.S.","https://en.wikipedia.org/wiki/Sneedville,_Tennessee",36.53194,-83.21417,OK
+53,Young Thug,Solo,https://en.wikipedia.org/wiki/Young_Thug,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+54,Farruko,Solo,https://en.wikipedia.org/wiki/Farruko,"Bayamón, Puerto Rico","https://en.wikipedia.org/wiki/Bayam%C3%B3n,_Puerto_Rico",18.38,-66.16333,OK
+55,Shawn Mendes,Solo,https://en.wikipedia.org/wiki/Shawn_Mendes,"Toronto, Ontario, Canada",https://en.wikipedia.org/wiki/Toronto,43.6525,-79.38167,OK
+56,Harry Styles,Solo,https://en.wikipedia.org/wiki/Harry_Styles,"Redditch, Worcestershire, England",https://en.wikipedia.org/wiki/Redditch,52.3065,-1.9457,OK
+57,Queen,Group,https://en.wikipedia.org/wiki/Queen_(band),"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+58,Sam Smith,Solo,https://en.wikipedia.org/wiki/Sam_Smith,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+59,One Direction,Group,https://en.wikipedia.org/wiki/One_Direction,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+60,Metro Boomin,Solo,https://en.wikipedia.org/wiki/Metro_Boomin,"St. Louis, Missouri, U.S.",https://en.wikipedia.org/wiki/St._Louis,38.62722,-90.19778,OK
+61,Olivia Rodrigo,Solo,https://en.wikipedia.org/wiki/Olivia_Rodrigo,"Murrieta, California, U.S.","https://en.wikipedia.org/wiki/Murrieta,_California",33.56944,-117.2025,OK
+62,Adele,Solo,https://en.wikipedia.org/wiki/Adele,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+63,Pritam,Solo,https://en.wikipedia.org/wiki/Pritam_(composer),"Calcutta, West Bengal, India",https://en.wikipedia.org/wiki/Calcutta,22.5675,88.37,OK
+64,Katy Perry,Solo,https://en.wikipedia.org/wiki/Katy_Perry,"Santa Barbara, California, U.S.","https://en.wikipedia.org/wiki/Santa_Barbara,_California",34.417,-119.7,OK
+65,Gunna,Solo,https://en.wikipedia.org/wiki/Gunna_(rapper),"College Park, Georgia, U.S.","https://en.wikipedia.org/wiki/College_Park,_Georgia",33.6175,-84.4675,OK
+66,Arctic Monkeys,Group,https://en.wikipedia.org/wiki/Arctic_Monkeys,"Sheffield, England",https://en.wikipedia.org/wiki/Sheffield,53.38083,-1.47028,OK
+67,Fuerza Regida,Group,https://en.wikipedia.org/wiki/Fuerza_Regida,"San Bernardino, California, U.S.","https://en.wikipedia.org/wiki/San_Bernardino,_California",34.10417,-117.29222,OK
+68,Junior H,Solo,https://en.wikipedia.org/wiki/Junior_H,"Cerano, Guanajuato, Mexico",https://en.wikipedia.org/wiki/Guanajuato,21.017,-101.267,OK
+69,"Tyler, The Creator",Solo,"https://en.wikipedia.org/wiki/Tyler,_The_Creator","Hawthorne, California, U.S.","https://en.wikipedia.org/wiki/Hawthorne,_California",33.91722,-118.34861,OK
+70,Selena Gomez,Solo,https://en.wikipedia.org/wiki/Selena_Gomez,"Grand Prairie, Texas, US","https://en.wikipedia.org/wiki/Grand_Prairie,_Texas",32.71528,-96.96611,OK
+71,Ty Dolla $ign,Solo,https://en.wikipedia.org/wiki/Ty_Dolla_$ign,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+72,The Beatles,Group,https://en.wikipedia.org/wiki/The_Beatles,"Liverpool, England",https://en.wikipedia.org/wiki/Liverpool,53.4072,-2.9917,OK
+73,Pitbull,Solo,https://en.wikipedia.org/wiki/Pitbull,"United States, Great Britain",https://en.wikipedia.org/wiki/United_States,40.0,-100.0,OK
+74,Nicky Jam,Solo,https://en.wikipedia.org/wiki/Nicky_Jam,"Lawrence, Massachusetts, U.S.","https://en.wikipedia.org/wiki/Lawrence,_Massachusetts",42.70694,-71.16361,OK
+75,Playboi Carti,Solo,https://en.wikipedia.org/wiki/Playboi_Carti,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+76,Halsey,Solo,https://en.wikipedia.org/wiki/Halsey_(singer),"Edison, New Jersey, US","https://en.wikipedia.org/wiki/Edison,_New_Jersey",40.5274,-74.3933,OK
+77,Wiz Khalifa,Solo,https://en.wikipedia.org/wiki/Wiz_Khalifa,"Minot, North Dakota, U.S.","https://en.wikipedia.org/wiki/Minot,_North_Dakota",48.237614,-101.279006,OK
+78,Michael Jackson,Solo,https://en.wikipedia.org/wiki/Michael_Jackson,"Gary, Indiana, US","https://en.wikipedia.org/wiki/Gary,_Indiana",41.59056,-87.34694,OK
+79,Sabrina Carpenter,Solo,https://en.wikipedia.org/wiki/Sabrina_Carpenter,"Quakertown, Pennsylvania, US","https://en.wikipedia.org/wiki/Quakertown,_Pennsylvania",40.44056,-75.34056,OK
+80,Frank Ocean,Solo,https://en.wikipedia.org/wiki/Frank_Ocean,"Long Beach, California, U.S.","https://en.wikipedia.org/wiki/Long_Beach,_California",33.76833,-118.19556,OK
+81,Die drei ???,Group,https://en.wikipedia.org/wiki/Die_drei_%3F%3F%3F,,,,,Birthplace/Origin missing
+82,JAŸ-Z,Solo,https://en.wikipedia.org/wiki/JA%C5%B8-Z,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+83,A$AP Rocky,Solo,https://en.wikipedia.org/wiki/A$AP_Rocky,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+84,Miley Cyrus,Solo,https://en.wikipedia.org/wiki/Miley_Cyrus,"Franklin, Tennessee, U.S.","https://en.wikipedia.org/wiki/Franklin,_Tennessee",35.92917,-86.8575,OK
+85,The Chainsmokers,Group,https://en.wikipedia.org/wiki/The_Chainsmokers,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+86,Marshmello,Solo,https://en.wikipedia.org/wiki/Marshmello,"Philadelphia, Pennsylvania, U.S.",https://en.wikipedia.org/wiki/Philadelphia,39.9528,-75.1636,OK
+87,Cardi B,Solo,https://en.wikipedia.org/wiki/Cardi_B,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+88,Twenty One Pilots,Group,https://en.wikipedia.org/wiki/Twenty_One_Pilots,"Columbus, Ohio, U.S.","https://en.wikipedia.org/wiki/Columbus,_Ohio",39.96222,-83.00056,OK
+89,Disney,Group,https://en.wikipedia.org/wiki/Disney,"The Walt Disney Studios, Burbank, California, U.S.",https://en.wikipedia.org/wiki/Walt_Disney_Studios_(Burbank),34.15694,-118.325,OK
+90,Arcángel,Solo,https://en.wikipedia.org/wiki/Arc%C3%A1ngel,"New York City, New York, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+91,Red Hot Chili Peppers,Group,https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers,"Los Angeles, California, U.S.","https://en.wikipedia.org/wiki/Los_Angeles,_California",34.05,-118.25,OK
+92,Camila Cabello,Solo,https://en.wikipedia.org/wiki/Camila_Cabello,"Cojímar, Habana del Este, Cuba",https://en.wikipedia.org/wiki/Coj%C3%ADmar,23.135,-82.394,OK
+93,$uicideboy$,Group,https://en.wikipedia.org/wiki/$uicideboy$,"New Orleans, Louisiana, U.S.","https://en.wikipedia.org/wiki/New_Orleans,_Louisiana",29.9761,-90.0783,OK
+94,OneRepublic,Group,https://en.wikipedia.org/wiki/OneRepublic,"Colorado Springs, Colorado, U.S.","https://en.wikipedia.org/wiki/Colorado_Springs,_Colorado",38.85778,-104.60583,OK
+95,Avicii,Solo,https://en.wikipedia.org/wiki/Avicii,"Stockholm, Sweden",https://en.wikipedia.org/wiki/Stockholm,59.32944,18.06861,OK
+96,Diplo,Solo,https://en.wikipedia.org/wiki/Diplo,"Tupelo, Mississippi, U.S.","https://en.wikipedia.org/wiki/Tupelo,_Mississippi",34.25972,-88.72583,OK
+97,Snoop Dogg,Solo,https://en.wikipedia.org/wiki/Snoop_Dogg,"Long Beach, California, U.S.","https://en.wikipedia.org/wiki/Long_Beach,_California",33.76833,-118.19556,OK
+98,Romeo Santos,Solo,https://en.wikipedia.org/wiki/Romeo_Santos,New York City,https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+99,50 Cent,Solo,https://en.wikipedia.org/wiki/50_Cent,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+100,Natanael Cano,Solo,https://en.wikipedia.org/wiki/Natanael_Cano,"Hermosillo, Sonora, Mexico",https://en.wikipedia.org/wiki/Hermosillo,29.09889,-110.95417,OK
+101,YoungBoy Never Broke Again,Solo,https://en.wikipedia.org/wiki/YoungBoy_Never_Broke_Again,"Baton Rouge, Louisiana, U.S.","https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana",30.4475,-91.17861,OK
+102,Mac Miller,Solo,https://en.wikipedia.org/wiki/Mac_Miller,"Pittsburgh, Pennsylvania, U.S.",https://en.wikipedia.org/wiki/Pittsburgh,40.43972,-79.97639,OK
+103,DaBaby,Solo,https://en.wikipedia.org/wiki/DaBaby,"Cleveland, Ohio, U.S.",https://en.wikipedia.org/wiki/Cleveland,41.4992,-81.6947,OK
+104,Don Toliver,Solo,https://en.wikipedia.org/wiki/Don_Toliver,"Houston, Texas, U.S.",https://en.wikipedia.org/wiki/Houston,29.75667,-95.36528,OK
+105,Zach Bryan,Solo,https://en.wikipedia.org/wiki/Zach_Bryan,"Yokosuka, Japan",https://en.wikipedia.org/wiki/Yokosuka,35.2815,139.672083,OK
+106,Kygo,Solo,https://en.wikipedia.org/wiki/Kygo,Singapore,https://en.wikipedia.org/wiki/Singapore,1.283,103.833,OK
+107,Sech,Solo,https://en.wikipedia.org/wiki/Sech_(singer),"Río Abajo, Panama",https://en.wikipedia.org/wiki/R%C3%ADo_Abajo,9.01944,-79.50139,OK
+108,The Neighbourhood,Group,https://en.wikipedia.org/wiki/The_Neighbourhood,"Newbury Park, California, U.S.","https://en.wikipedia.org/wiki/Newbury_Park,_California",34.18417,-118.90972,OK
+109,Quavo,Solo,https://en.wikipedia.org/wiki/Quavo,"Athens, Georgia, U.S.","https://en.wikipedia.org/wiki/Athens,_Georgia",33.95,-83.383,OK
+110,Henrique & Juliano,Group,https://en.wikipedia.org/wiki/Henrique_%26_Juliano,"Palmeirópolis, Tocantins, Brazil",https://en.wikipedia.org/wiki/Palmeir%C3%B3polis,-13.067,-48.367,OK
+111,Luke Combs,Solo,https://en.wikipedia.org/wiki/Luke_Combs,"Huntersville, North Carolina, U.S.","https://en.wikipedia.org/wiki/Huntersville,_North_Carolina",35.40611,-80.87167,OK
+112,Elton John,Solo,https://en.wikipedia.org/wiki/Elton_John,"Pinner, Middlesex, England",https://en.wikipedia.org/wiki/Pinner,51.5932,-0.3894,OK
+113,Manuel Turizo,Solo,https://en.wikipedia.org/wiki/Manuel_Turizo,"Montería, Córdoba, Colombia",https://en.wikipedia.org/wiki/Monter%C3%ADa,8.75,-75.883,OK
+114,Trippie Redd,Solo,https://en.wikipedia.org/wiki/Trippie_Redd,"Canton, Ohio, U.S.","https://en.wikipedia.org/wiki/Canton,_Ohio",40.79861,-81.375,OK
+115,Tate McRae,Solo,https://en.wikipedia.org/wiki/Tate_McRae,"Calgary, Alberta, Canada",https://en.wikipedia.org/wiki/Calgary,51.0475,-114.0625,OK
+116,Lil Peep,Solo,https://en.wikipedia.org/wiki/Lil_Peep,"Allentown, Pennsylvania, U.S.","https://en.wikipedia.org/wiki/Allentown,_Pennsylvania",40.60167,-75.47722,OK
+117,Metallica,Group,https://en.wikipedia.org/wiki/Metallica,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+118,Don Omar,Solo,https://en.wikipedia.org/wiki/Don_Omar,"Santurce, San Juan, Puerto Rico","https://en.wikipedia.org/wiki/Santurce,_San_Juan,_Puerto_Rico",18.44667,-66.06889,OK
+119,USHER,Solo,https://en.wikipedia.org/wiki/Usher_(musician),"Dallas, Texas, U.S.",https://en.wikipedia.org/wiki/Dallas,32.77917,-96.80889,OK
+120,Charlie Puth,Solo,https://en.wikipedia.org/wiki/Charlie_Puth,"Rumson, New Jersey, United States","https://en.wikipedia.org/wiki/Rumson,_New_Jersey",40.37194,-73.99944,OK
+121,Justin Timberlake,Solo,https://en.wikipedia.org/wiki/Justin_Timberlake,"Memphis, Tennessee, U.S.","https://en.wikipedia.org/wiki/Memphis,_Tennessee",35.14611,-90.05194,OK
+122,Tiësto,Solo,https://en.wikipedia.org/wiki/Ti%C3%ABsto,"Breda, North Brabant, Netherlands",https://en.wikipedia.org/wiki/Breda,51.58889,4.77583,OK
+123,Sean Paul,Solo,https://en.wikipedia.org/wiki/Sean_Paul,"Kingston, Jamaica","https://en.wikipedia.org/wiki/Kingston,_Jamaica",17.97139,-76.79306,OK
+124,Tyga,Solo,https://en.wikipedia.org/wiki/Tyga,"Compton, California, U.S.","https://en.wikipedia.org/wiki/Compton,_California",33.89667,-118.225,OK
+125,Kali Uchis,Solo,https://en.wikipedia.org/wiki/Kali_Uchis,"Alexandria, Virginia, U.S.","https://en.wikipedia.org/wiki/Alexandria,_Virginia",38.82028,-77.05028,OK
+126,Kodak Black,Solo,https://en.wikipedia.org/wiki/Kodak_Black,"Pompano Beach, Florida, U.S.","https://en.wikipedia.org/wiki/Pompano_Beach,_Florida",26.23472,-80.12556,OK
+127,Jason Derulo,Solo,https://en.wikipedia.org/wiki/Jason_Derulo,"Miramar, Florida, U.S.","https://en.wikipedia.org/wiki/Miramar,_Florida",25.97667,-80.32306,OK
+128,BLACKPINK,Group,https://en.wikipedia.org/wiki/BLACKPINK,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+129,JHAYCO,Solo,https://en.wikipedia.org/wiki/Jhayco,"Río Piedras, San Juan, Puerto Rico","https://en.wikipedia.org/wiki/R%C3%ADo_Piedras,_Puerto_Rico",18.39556,-66.04583,OK
+130,Bebe Rexha,Solo,https://en.wikipedia.org/wiki/Bebe_Rexha,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+131,Daft Punk,Group,https://en.wikipedia.org/wiki/Daft_Punk,"Paris, France","https://en.wikipedia.org/wiki/Paris,_France",48.8567,2.3522,OK
+132,Luis Miguel,Solo,https://en.wikipedia.org/wiki/Luis_Miguel,"San Juan, Puerto Rico","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",18.40639,-66.06389,OK
+133,Demi Lovato,Solo,https://en.wikipedia.org/wiki/Demi_Lovato,"Albuquerque, New Mexico, U.S.","https://en.wikipedia.org/wiki/Albuquerque,_New_Mexico",35.08444,-106.65167,OK
+134,Akon,Solo,https://en.wikipedia.org/wiki/Akon,"St. Louis, Missouri, U.S.",https://en.wikipedia.org/wiki/St._Louis,38.62722,-90.19778,OK
+135,AC/DC,Group,https://en.wikipedia.org/wiki/AC/DC,"Sydney, New South Wales, Australia",https://en.wikipedia.org/wiki/Sydney,-33.86778,151.21,OK
+136,Sebastian Yatra,Solo,https://en.wikipedia.org/wiki/Sebastian_Yatra,"Medellín, Antioquia, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+137,Carín León,Solo,https://en.wikipedia.org/wiki/Car%C3%ADn_Le%C3%B3n,"Hermosillo, Sonora, Mexico",https://en.wikipedia.org/wiki/Hermosillo,29.09889,-110.95417,OK
+138,Alan Walker,Solo,https://en.wikipedia.org/wiki/Alan_Walker,"Northampton, England",https://en.wikipedia.org/wiki/Northampton,52.230375,-0.893753,OK
+139,A Boogie Wit da Hoodie,Solo,https://en.wikipedia.org/wiki/A_Boogie_Wit_da_Hoodie,"The Bronx, New York City, U.S.",https://en.wikipedia.org/wiki/The_Bronx,40.83722,-73.88611,OK
+140,Fleetwood Mac,Group,https://en.wikipedia.org/wiki/Fleetwood_Mac,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+141,Hozier,Solo,https://en.wikipedia.org/wiki/Hozier,"Newcastle, County Wicklow, Ireland","https://en.wikipedia.org/wiki/Newcastle,_County_Wicklow",53.0692,-6.0621,OK
+142,Ellie Goulding,Solo,https://en.wikipedia.org/wiki/Ellie_Goulding,"Hereford, Herefordshire, England",https://en.wikipedia.org/wiki/Hereford,52.056,-2.716,OK
+143,Radiohead,Group,https://en.wikipedia.org/wiki/Radiohead,"Abingdon, Oxfordshire, England",https://en.wikipedia.org/wiki/Abingdon-on-Thames,51.67167,-1.27833,OK
+144,Big Sean,Solo,https://en.wikipedia.org/wiki/Big_Sean,"Santa Monica, California, U.S.","https://en.wikipedia.org/wiki/Santa_Monica,_California",34.02194,-118.48139,OK
+145,Flo Rida,Solo,https://en.wikipedia.org/wiki/Flo_Rida,"Miami Gardens, Florida, U.S.","https://en.wikipedia.org/wiki/Miami_Gardens,_Florida",25.94194,-80.25639,OK
+146,P!nk,Solo,https://en.wikipedia.org/wiki/P!nk,"Doylestown, Pennsylvania, U.S.","https://en.wikipedia.org/wiki/Doylestown,_Pennsylvania",40.31278,-75.12889,OK
+147,Nirvana,Group,https://en.wikipedia.org/wiki/Nirvana_(band),"Aberdeen, Washington, U.S.","https://en.wikipedia.org/wiki/Aberdeen,_Washington",46.95861,-123.81056,OK
+148,Pop Smoke,Solo,https://en.wikipedia.org/wiki/Pop_Smoke,"Brooklyn, New York City, U.S.",https://en.wikipedia.org/wiki/Brooklyn,40.65,-73.95,OK
+149,Britney Spears,Solo,https://en.wikipedia.org/wiki/Britney_Spears,"McComb, Mississippi, U.S.","https://en.wikipedia.org/wiki/McComb,_Mississippi",31.244472,-90.471592,OK
+150,James Arthur,Solo,https://en.wikipedia.org/wiki/James_Arthur,"Middlesbrough, North Yorkshire, England","https://en.wikipedia.org/wiki/Middlesbrough,_North_Yorkshire",54.57611,-1.23472,OK
+151,Tory Lanez,Solo,https://en.wikipedia.org/wiki/Tory_Lanez,"Brampton, Ontario, Canada",https://en.wikipedia.org/wiki/Brampton,43.68833,-79.76083,OK
+152,Pharrell Williams,Solo,https://en.wikipedia.org/wiki/Pharrell_Williams,"Virginia Beach, Virginia, U.S.","https://en.wikipedia.org/wiki/Virginia_Beach,_Virginia",36.85,-75.97778,OK
+153,DJ Snake,Solo,https://en.wikipedia.org/wiki/DJ_Snake,"Paris, France",https://en.wikipedia.org/wiki/Paris,48.8567,2.3522,OK
+154,Daniel Caesar,Solo,https://en.wikipedia.org/wiki/Daniel_Caesar,"Scarborough, Ontario, Canada","https://en.wikipedia.org/wiki/Scarborough,_Ontario",43.75583,-79.23083,OK
+155,Black Eyed Peas,Group,https://en.wikipedia.org/wiki/Black_Eyed_Peas,"Los Angeles, California",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+156,Swae Lee,Solo,https://en.wikipedia.org/wiki/Swae_Lee,"Inglewood, California, U.S.","https://en.wikipedia.org/wiki/Inglewood,_California",33.9575,-118.34611,OK
+157,Shreya Ghoshal,Solo,https://en.wikipedia.org/wiki/Shreya_Ghoshal,"Berhampore, West Bengal, India",https://en.wikipedia.org/wiki/Berhampore,24.1,88.25,OK
+158,Duki,Solo,https://en.wikipedia.org/wiki/Duki_(rapper),"Almagro, Buenos Aires, Argentina","https://en.wikipedia.org/wiki/Buenos_Aires,_Argentina",-34.60389,-58.38139,OK
+159,Bizarrap,Solo,https://en.wikipedia.org/wiki/Bizarrap,"Ramos Mejía, Argentina",https://en.wikipedia.org/wiki/Ramos_Mej%C3%ADa,-34.65,-58.567,OK
+160,Migos,Group,https://en.wikipedia.org/wiki/Migos,"Lawrenceville, Georgia, U.S.","https://en.wikipedia.org/wiki/Lawrenceville,_Georgia",33.95222,-83.99333,OK
+161,The Kid LAROI,Solo,https://en.wikipedia.org/wiki/The_Kid_LAROI,"Sydney, New South Wales, Australia",https://en.wikipedia.org/wiki/Sydney,-33.86778,151.21,OK
+162,Marília Mendonça,Solo,https://en.wikipedia.org/wiki/Mar%C3%ADlia_Mendon%C3%A7a,"Cristianópolis, Goiás, Brazil",https://en.wikipedia.org/wiki/Cristian%C3%B3polis,-17.19889,-48.69806,OK
+163,Anitta,Solo,https://en.wikipedia.org/wiki/Anitta_(singer),"Rio de Janeiro, Brazil",https://en.wikipedia.org/wiki/Rio_de_Janeiro,-22.91111,-43.20556,OK
+164,Green Day,Group,https://en.wikipedia.org/wiki/Green_Day,"Rodeo, California, U.S.","https://en.wikipedia.org/wiki/Rodeo,_California",38.03306,-122.26694,OK
+165,Lil Durk,Solo,https://en.wikipedia.org/wiki/Lil_Durk,"Chicago, Illinois, U.S.",https://en.wikipedia.org/wiki/Chicago,41.88194,-87.62778,OK
+166,Polo G,Solo,https://en.wikipedia.org/wiki/Polo_G,"Chicago, Illinois, U.S.",https://en.wikipedia.org/wiki/Chicago,41.88194,-87.62778,OK
+167,A.R. Rahman,Solo,https://en.wikipedia.org/wiki/A.R._Rahman,"Madras, Madras State, India",https://en.wikipedia.org/wiki/Madras,13.0825,80.275,OK
+168,G-Eazy,Solo,https://en.wikipedia.org/wiki/G-Eazy,"Oakland, California, US","https://en.wikipedia.org/wiki/Oakland,_California",37.80444,-122.27083,OK
+169,Kid Cudi,Solo,https://en.wikipedia.org/wiki/Kid_Cudi,"Cleveland, Ohio, U.S.",https://en.wikipedia.org/wiki/Cleveland,41.4992,-81.6947,OK
+170,Justin Quiles,Solo,https://en.wikipedia.org/wiki/Justin_Quiles,"Bridgeport, Connecticut, U.S.","https://en.wikipedia.org/wiki/Bridgeport,_Connecticut",41.18639,-73.19556,OK
+171,Bob Marley & The Wailers,Group,https://en.wikipedia.org/wiki/Bob_Marley_%26_The_Wailers,"Kingston, Jamaica","https://en.wikipedia.org/wiki/Kingston,_Jamaica",17.97139,-76.79306,OK
+172,Stray Kids,Group,https://en.wikipedia.org/wiki/Stray_Kids,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+173,Anirudh Ravichander,Solo,https://en.wikipedia.org/wiki/Anirudh_Ravichander,"Chennai, Tamil Nadu, India",https://en.wikipedia.org/wiki/Chennai,13.0825,80.275,OK
+174,Ne-Yo,Solo,https://en.wikipedia.org/wiki/Ne-Yo,"Camden, Arkansas, U.S.","https://en.wikipedia.org/wiki/Camden,_Arkansas",33.58444,-92.83417,OK
+175,Gucci Mane,Solo,https://en.wikipedia.org/wiki/Gucci_Mane,"Bessemer, Alabama, US","https://en.wikipedia.org/wiki/Bessemer,_Alabama",33.37111,-86.97278,OK
+176,ROSALÍA,Solo,https://en.wikipedia.org/wiki/Rosal%C3%ADa,"Sant Cugat del Vallès, Catalonia, Spain",https://en.wikipedia.org/wiki/Sant_Cugat_del_Vall%C3%A8s,41.467,2.083,OK
+177,Charli xcx,Solo,https://en.wikipedia.org/wiki/Charli_xcx,"Cambridge, England",https://en.wikipedia.org/wiki/Cambridge,52.205,0.1225,OK
+178,Joji,Solo,https://en.wikipedia.org/wiki/Joji_(musician),"Osaka, Japan",https://en.wikipedia.org/wiki/Osaka,34.69389,135.50222,OK
+179,Fall Out Boy,Group,https://en.wikipedia.org/wiki/Fall_Out_Boy,"Wilmette, Illinois, U.S.","https://en.wikipedia.org/wiki/Wilmette,_Illinois",42.07722,-87.72361,OK
+180,PARTYNEXTDOOR,Solo,https://en.wikipedia.org/wiki/PARTYNEXTDOOR,"Mississauga, Ontario, Canada",https://en.wikipedia.org/wiki/Mississauga,43.6,-79.65,OK
+181,Jorge & Mateus,Group,https://en.wikipedia.org/wiki/Jorge_%26_Mateus,"Itumbiara, Goiás, Brazil",https://en.wikipedia.org/wiki/Itumbiara,-18.41667,-49.21667,OK
+182,Offset,Solo,https://en.wikipedia.org/wiki/Offset_(rapper),"Lawrenceville, Georgia, U.S.","https://en.wikipedia.org/wiki/Lawrenceville,_Georgia",33.95222,-83.99333,OK
+183,Panic! At The Disco,Group,https://en.wikipedia.org/wiki/Panic!_At_The_Disco,"Las Vegas, Nevada, U.S.",https://en.wikipedia.org/wiki/Las_Vegas,36.16917,-115.14056,OK
+184,Tame Impala,Solo,https://en.wikipedia.org/wiki/Tame_Impala,"Perth, Western Australia, Australia",https://en.wikipedia.org/wiki/Perth,-32.0,115.9,OK
+185,Quevedo,Solo,https://en.wikipedia.org/wiki/Quevedo_(singer),"Madrid, Spain",https://en.wikipedia.org/wiki/Madrid,40.4169,-3.7033,OK
+186,Morat,Group,https://en.wikipedia.org/wiki/Morat_(band),"Bogotá, Colombia",https://en.wikipedia.org/wiki/Bogot%C3%A1,4.71111,-74.07222,OK
+187,Zara Larsson,Solo,https://en.wikipedia.org/wiki/Zara_Larsson,"Solna, Stockholm County, Sweden",https://en.wikipedia.org/wiki/Solna,59.35,18.0,OK
+188,Tito Double P,Solo,https://en.wikipedia.org/wiki/Tito_Double_P,"Tepic, Nayarit, Mexico",https://en.wikipedia.org/wiki/Tepic,21.50833,-104.89306,OK
+189,Jul,Solo,https://en.wikipedia.org/wiki/Jul_(rapper),"Marseille, France",https://en.wikipedia.org/wiki/Marseille,43.2964,5.37,OK
+190,2Pac,Solo,https://en.wikipedia.org/wiki/2Pac,"Manhattan, New York City, U.S.",https://en.wikipedia.org/wiki/Manhattan,40.7127,-74.0059,OK
+191,Gorillaz,Group,https://en.wikipedia.org/wiki/Gorillaz,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+192,Lewis Capaldi,Solo,https://en.wikipedia.org/wiki/Lewis_Capaldi,"Glasgow, Scotland",https://en.wikipedia.org/wiki/Glasgow,55.86111,-4.25,OK
+193,Grupo Frontera,Group,https://en.wikipedia.org/wiki/Grupo_Frontera,"Edinburg, Texas, U.S.","https://en.wikipedia.org/wiki/Edinburg,_Texas",26.30417,-98.16389,OK
+194,Camilo,Solo,https://en.wikipedia.org/wiki/Camilo_(singer),"Medellín, Antioquia, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+195,Lenny Tavárez,Solo,https://en.wikipedia.org/wiki/Lenny_Tav%C3%A1rez,"San Juan, Puerto Rico",https://en.wikipedia.org/wiki/San_Juan_(Puerto_Rico),18.40639,-66.06389,OK
+196,2 Chainz,Solo,https://en.wikipedia.org/wiki/2_Chainz,"College Park, Georgia, U.S.","https://en.wikipedia.org/wiki/College_Park,_Georgia",33.6175,-84.4675,OK
+197,NF,Solo,https://en.wikipedia.org/wiki/NF_(rapper),"Gladwin, Michigan, U.S.","https://en.wikipedia.org/wiki/Gladwin,_Michigan",43.98306,-84.48972,OK
+198,Bryson Tiller,Solo,https://en.wikipedia.org/wiki/Bryson_Tiller,"Louisville, Kentucky, U.S.","https://en.wikipedia.org/wiki/Louisville,_Kentucky",38.25611,-85.75139,OK
+199,Rels B,Solo,https://en.wikipedia.org/wiki/Rels_B,"Palma de Mallorca, Spain",https://en.wikipedia.org/wiki/Palma_de_Mallorca,39.567,2.65,OK
+200,Roddy Ricch,Solo,https://en.wikipedia.org/wiki/Roddy_Ricch,"Compton, California, U.S.","https://en.wikipedia.org/wiki/Compton,_California",33.89667,-118.225,OK
+201,Guns N' Roses,Group,https://en.wikipedia.org/wiki/Guns_N%27_Roses,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+202,Mariah Carey,Solo,https://en.wikipedia.org/wiki/Mariah_Carey,"Huntington, New York, US","https://en.wikipedia.org/wiki/Huntington,_New_York",40.86,-73.35222,OK
+203,Noah Kahan,Solo,https://en.wikipedia.org/wiki/Noah_Kahan,"Strafford, Vermont, U.S.","https://en.wikipedia.org/wiki/Strafford,_Vermont",43.87,-72.37722,OK
+204,Megan Thee Stallion,Solo,https://en.wikipedia.org/wiki/Megan_Thee_Stallion,"San Antonio, Texas, U.S.",https://en.wikipedia.org/wiki/San_Antonio,29.425,-98.4939,OK
+205,Christian Nodal,Solo,https://en.wikipedia.org/wiki/Christian_Nodal,"Caborca, Sonora, Mexico",https://en.wikipedia.org/wiki/Caborca,30.717,-112.15,OK
+206,Brent Faiyaz,Solo,https://en.wikipedia.org/wiki/Brent_Faiyaz,"Columbia, Maryland, U.S.","https://en.wikipedia.org/wiki/Columbia,_Maryland",39.20361,-76.85694,OK
+207,Martin Garrix,Solo,https://en.wikipedia.org/wiki/Martin_Garrix,"Amstelveen, Netherlands",https://en.wikipedia.org/wiki/Amstelveen,52.3,4.85,OK
+208,Banda MS de Sergio Lizárraga,Group,https://en.wikipedia.org/wiki/Banda_MS_de_Sergio_Liz%C3%A1rraga,"Mazatlán, Sinaloa, México",https://en.wikipedia.org/wiki/Mazatl%C3%A1n,23.217,-106.417,OK
+209,Pink Floyd,Group,https://en.wikipedia.org/wiki/Pink_Floyd,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+210,mgk,Solo,https://en.wikipedia.org/wiki/Mgk,"Houston, Texas, U.S.",https://en.wikipedia.org/wiki/Houston,29.75667,-95.36528,OK
+211,Wisin & Yandel,Group,https://en.wikipedia.org/wiki/Wisin_%26_Yandel,"Cayey, Puerto Rico","https://en.wikipedia.org/wiki/Cayey,_Puerto_Rico",18.11167,-66.16583,OK
+212,Dr. Dre,Solo,https://en.wikipedia.org/wiki/Dr._Dre,"Compton, California, U.S.","https://en.wikipedia.org/wiki/Compton,_California",33.89667,-118.225,OK
+213,Mora,Solo,https://en.wikipedia.org/wiki/Mora_(singer),"San Juan, Puerto Rico","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",18.40639,-66.06389,OK
+214,Cigarettes After Sex,Group,https://en.wikipedia.org/wiki/Cigarettes_After_Sex,"El Paso, Texas, U.S.","https://en.wikipedia.org/wiki/El_Paso,_Texas",31.75917,-106.48861,OK
+215,Childish Gambino,Solo,https://en.wikipedia.org/wiki/Childish_Gambino,"Edwards Air Force Base, California, U.S.",https://en.wikipedia.org/wiki/Edwards_Air_Force_Base,34.90556,-117.88361,OK
+216,Wisin,Solo,https://en.wikipedia.org/wiki/Wisin,"Cayey, Puerto Rico","https://en.wikipedia.org/wiki/Cayey,_Puerto_Rico",18.11167,-66.16583,OK
+217,Major Lazer,Group,https://en.wikipedia.org/wiki/Major_Lazer,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+218,John Mayer,Solo,https://en.wikipedia.org/wiki/John_Mayer,"Bridgeport, Connecticut, U.S.","https://en.wikipedia.org/wiki/Bridgeport,_Connecticut",41.18639,-73.19556,OK
+219,Miguel,Solo,https://en.wikipedia.org/wiki/Miguel_(singer),"Lynwood, California, U.S.","https://en.wikipedia.org/wiki/Lynwood,_California",33.92472,-118.20194,OK
+220,Lil Nas X,Solo,https://en.wikipedia.org/wiki/Lil_Nas_X,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+221,System Of A Down,Group,https://en.wikipedia.org/wiki/System_Of_A_Down,"Glendale, California, U.S.","https://en.wikipedia.org/wiki/Glendale,_California",34.14611,-118.255,OK
+222,Logic,Solo,https://en.wikipedia.org/wiki/Logic_(rapper),"Rockville, Maryland, U.S.","https://en.wikipedia.org/wiki/Rockville,_Maryland",39.08,-77.14278,OK
+223,ABBA,Group,https://en.wikipedia.org/wiki/ABBA,"Stockholm, Sweden",https://en.wikipedia.org/wiki/Stockholm,59.32944,18.06861,OK
+224,Becky G,Solo,https://en.wikipedia.org/wiki/Becky_G,"Inglewood, California, U.S.","https://en.wikipedia.org/wiki/Inglewood,_California",33.9575,-118.34611,OK
+225,Yandel,Solo,https://en.wikipedia.org/wiki/Yandel,"Cayey, Puerto Rico","https://en.wikipedia.org/wiki/Cayey,_Puerto_Rico",18.11167,-66.16583,OK
+226,Enrique Iglesias,Solo,https://en.wikipedia.org/wiki/Enrique_Iglesias,"Madrid, Spain",https://en.wikipedia.org/wiki/Madrid,40.4169,-3.7033,OK
+227,Lil Yachty,Solo,https://en.wikipedia.org/wiki/Lil_Yachty,"Mableton, Georgia, U.S.","https://en.wikipedia.org/wiki/Mableton,_Georgia",33.81833,-84.57611,OK
+228,Luis R Conriquez,Solo,https://en.wikipedia.org/wiki/Luis_R_Conriquez,"Caborca, Sonora, Mexico",https://en.wikipedia.org/wiki/Caborca,30.717,-112.15,OK
+229,Zion & Lennox,Group,https://en.wikipedia.org/wiki/Zion_%26_Lennox,"Carolina, Puerto Rico","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico",18.40611,-65.96722,OK
+230,5 Seconds of Summer,Group,https://en.wikipedia.org/wiki/5_Seconds_of_Summer,"Sydney, New South Wales, Australia",https://en.wikipedia.org/wiki/Sydney,-33.86778,151.21,OK
+231,Jack Harlow,Solo,https://en.wikipedia.org/wiki/Jack_Harlow,"Louisville, Kentucky, U.S.","https://en.wikipedia.org/wiki/Louisville,_Kentucky",38.25611,-85.75139,OK
+232,TWICE,Group,https://en.wikipedia.org/wiki/TWICE,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+233,Ñengo Flow,Solo,https://en.wikipedia.org/wiki/%C3%91engo_Flow,"Río Piedras, Puerto Rico","https://en.wikipedia.org/wiki/R%C3%ADo_Piedras,_Puerto_Rico",18.39556,-66.04583,OK
+234,Ava Max,Solo,https://en.wikipedia.org/wiki/Ava_Max,"Milwaukee, Wisconsin, US",https://en.wikipedia.org/wiki/Milwaukee,43.05,-87.95,OK
+235,ZAYN,Solo,https://en.wikipedia.org/wiki/ZAYN_(singer),"Bradford, West Yorkshire, England",https://en.wikipedia.org/wiki/Bradford,53.79444,-1.75194,OK
+236,Michael Bublé,Solo,https://en.wikipedia.org/wiki/Michael_Bubl%C3%A9,"Burnaby, British Columbia, Canada",https://en.wikipedia.org/wiki/Burnaby,49.267,-122.967,OK
+237,Macklemore,Solo,https://en.wikipedia.org/wiki/Macklemore,"Seattle, Washington, U.S.",https://en.wikipedia.org/wiki/Seattle,47.60389,-122.33,OK
+238,Anne-Marie,Solo,https://en.wikipedia.org/wiki/Anne-Marie,"East Tilbury, Essex, England",https://en.wikipedia.org/wiki/East_Tilbury,51.4657,0.4294,OK
+239,The Rolling Stones,Group,https://en.wikipedia.org/wiki/The_Rolling_Stones,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+240,Frank Sinatra,Solo,https://en.wikipedia.org/wiki/Frank_Sinatra,"Hoboken, New Jersey, U.S.","https://en.wikipedia.org/wiki/Hoboken,_New_Jersey",40.745,-74.0325,OK
+241,Robin Schulz,Solo,https://en.wikipedia.org/wiki/Robin_Schulz,"Osnabrück, West Germany",https://en.wikipedia.org/wiki/Osnabr%C3%BCck,52.283,8.05,OK
+242,Bryant Myers,Solo,https://en.wikipedia.org/wiki/Bryant_Myers,"Carolina, Puerto Rico","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico",18.40611,-65.96722,OK
+243,Gusttavo Lima,Solo,https://en.wikipedia.org/wiki/Gusttavo_Lima,"Presidente Olegário, Minas Gerais, Brazil",https://en.wikipedia.org/wiki/Presidente_Oleg%C3%A1rio,-18.41778,-46.41778,OK
+244,Eladio Carrion,Solo,https://en.wikipedia.org/wiki/Eladio_Carrion,"Kansas City, Kansas, U.S.","https://en.wikipedia.org/wiki/Kansas_City,_Kansas",39.10667,-94.67639,OK
+245,Grupo Firme,Group,https://en.wikipedia.org/wiki/Grupo_Firme,"Tijuana, Baja California, Mexico",https://en.wikipedia.org/wiki/Tijuana,32.525,-117.03333,OK
+246,Amitabh Bhattacharya,Solo,https://en.wikipedia.org/wiki/Amitabh_Bhattacharya,"Lucknow, Uttar Pradesh, India",https://en.wikipedia.org/wiki/Lucknow,26.85,80.95,OK
+247,Alicia Keys,Solo,https://en.wikipedia.org/wiki/Alicia_Keys,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+248,Kesha,Solo,https://en.wikipedia.org/wiki/Kesha,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+249,LAUV,Solo,https://en.wikipedia.org/wiki/Lauv,"San Francisco, California, U.S.",https://en.wikipedia.org/wiki/San_Francisco,37.7775,-122.41639,OK
+250,Madonna,Solo,https://en.wikipedia.org/wiki/Madonna,"Bay City, Michigan, US","https://en.wikipedia.org/wiki/Bay_City,_Michigan",43.595,-83.88861,OK
+251,Reik,Group,https://en.wikipedia.org/wiki/Reik,"Mexicali, Baja California, Mexico",https://en.wikipedia.org/wiki/Mexicali,32.66333,-115.46778,OK
+252,John Legend,Solo,https://en.wikipedia.org/wiki/John_Legend,"Springfield, Ohio, U.S.","https://en.wikipedia.org/wiki/Springfield,_Ohio",39.92,-83.77083,OK
+253,Meghan Trainor,Solo,https://en.wikipedia.org/wiki/Meghan_Trainor,"Nantucket, Massachusetts, U.S.",https://en.wikipedia.org/wiki/Nantucket,41.28278,-70.09944,OK
+254,Lil Tecca,Solo,https://en.wikipedia.org/wiki/Lil_Tecca,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+255,Lorde,Solo,https://en.wikipedia.org/wiki/Lorde,"Takapuna, Auckland, New Zealand",https://en.wikipedia.org/wiki/Takapuna,-36.787,174.772,OK
+256,MC Ryan SP,Solo,https://pt.wikipedia.org/wiki/MC_Ryan_SP,"São Paulo, SP",https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo,-23.55028,-46.63389,OK
+257,Chris Stapleton,Solo,https://en.wikipedia.org/wiki/Chris_Stapleton,"Lexington, Kentucky, U.S.","https://en.wikipedia.org/wiki/Lexington,_Kentucky",38.04639,-84.49694,OK
+258,French Montana,Solo,https://en.wikipedia.org/wiki/French_Montana,"Casablanca, Morocco",https://en.wikipedia.org/wiki/Casablanca,33.533,-7.583,OK
+259,Melanie Martinez,Solo,https://en.wikipedia.org/wiki/Melanie_Martinez,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+260,Elvis Presley,Solo,https://en.wikipedia.org/wiki/Elvis_Presley,"Tupelo, Mississippi, US","https://en.wikipedia.org/wiki/Tupelo,_Mississippi",34.25972,-88.72583,OK
+261,Rick Ross,Solo,https://en.wikipedia.org/wiki/Rick_Ross,"Clarksdale, Mississippi, U.S.","https://en.wikipedia.org/wiki/Clarksdale,_Mississippi",34.2,-90.567,OK
+262,Cris MJ,Solo,https://en.wikipedia.org/wiki/Cris_MJ,"La Serena, Chile","https://en.wikipedia.org/wiki/La_Serena,_Chile",-29.9,-71.25,OK
+263,Zedd,Solo,https://en.wikipedia.org/wiki/Zedd,"Saratov, Russian SFSR, Soviet Union",https://en.wikipedia.org/wiki/Saratov,51.53,46.035,OK
+264,Paramore,Group,https://en.wikipedia.org/wiki/Paramore,"Franklin, Tennessee, U.S.","https://en.wikipedia.org/wiki/Franklin,_Tennessee",35.92917,-86.8575,OK
+265,Chance the Rapper,Solo,https://en.wikipedia.org/wiki/Chance_the_Rapper,"Chicago, Illinois, U.S.",https://en.wikipedia.org/wiki/Chicago,41.88194,-87.62778,OK
+266,Ninho,Solo,https://en.wikipedia.org/wiki/Ninho,"Paris, France",https://en.wikipedia.org/wiki/Paris,48.8567,2.3522,OK
+267,blackbear,Solo,https://en.wikipedia.org/wiki/Blackbear_(musician),"Daytona Beach, Florida, U.S.","https://en.wikipedia.org/wiki/Daytona_Beach,_Florida",29.21083,-81.08944,OK
+268,Creedence Clearwater Revival,Group,https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival,"El Cerrito, California, U.S.","https://en.wikipedia.org/wiki/El_Cerrito,_California",37.91583,-122.31167,OK
+269,T-Pain,Solo,https://en.wikipedia.org/wiki/T-Pain,"Tallahassee, Florida, U.S.","https://en.wikipedia.org/wiki/Tallahassee,_Florida",30.44194,-84.28194,OK
+270,Jung Kook,Solo,https://en.wikipedia.org/wiki/Jung_Kook,"Busan, South Korea",https://en.wikipedia.org/wiki/Busan,35.18,129.075,OK
+271,Skrillex,Solo,https://en.wikipedia.org/wiki/Skrillex,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+272,DJ Khaled,Solo,https://en.wikipedia.org/wiki/DJ_Khaled,"New Orleans, Louisiana, U.S.",https://en.wikipedia.org/wiki/New_Orleans,29.9761,-90.0783,OK
+273,Wizkid,Solo,https://en.wikipedia.org/wiki/Wizkid,"Ojuelegba, Lagos, Nigeria",https://en.wikipedia.org/wiki/Ojuelegba,6.50927,3.36685,OK
+274,Oasis,Group,https://en.wikipedia.org/wiki/Oasis_(band),"Manchester, England",https://en.wikipedia.org/wiki/Manchester,53.47944,-2.24528,OK
+275,Christina Aguilera,Solo,https://en.wikipedia.org/wiki/Christina_Aguilera,"New York City, US",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+276,Slipknot,Group,https://en.wikipedia.org/wiki/Slipknot_(band),"Des Moines, Iowa, U.S.","https://en.wikipedia.org/wiki/Des_Moines,_Iowa",41.59083,-93.62083,OK
+277,Irshad Kamil,Solo,https://en.wikipedia.org/wiki/Irshad_Kamil,"Malerkotla, Punjab, India",https://en.wikipedia.org/wiki/Malerkotla,30.5167,75.8833,OK
+278,Little Mix,Group,https://en.wikipedia.org/wiki/Little_Mix,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+279,Beéle,Solo,https://en.wikipedia.org/wiki/Be%C3%A9le,"Barranquilla, Atlántico, Colombia",https://en.wikipedia.org/wiki/Barranquilla,10.98333,-74.80194,OK
+280,The Notorious B.I.G.,Solo,https://en.wikipedia.org/wiki/The_Notorious_B.I.G.,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+281,Mitski,Solo,https://en.wikipedia.org/wiki/Mitski,"Mie Prefecture, Japan",https://en.wikipedia.org/wiki/Mie_Prefecture,34.7,136.5,OK
+282,Tainy,Solo,https://en.wikipedia.org/wiki/Tainy,"San Juan, Puerto Rico","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",18.40639,-66.06389,OK
+283,Zé Neto & Cristiano,Group,https://pt.wikipedia.org/wiki/Z%C3%A9_Neto_%26_Cristiano,"São José do Rio Preto, São Paulo",https://pt.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_do_Rio_Preto,-20.82,-49.37889,OK
+284,Rammstein,Group,https://en.wikipedia.org/wiki/Rammstein,"Berlin, Germany",https://en.wikipedia.org/wiki/Berlin,52.52,13.405,OK
+285,Labrinth,Solo,https://en.wikipedia.org/wiki/Labrinth,"Hackney, London, England",https://en.wikipedia.org/wiki/London_Borough_of_Hackney,51.55,-0.05833,OK
+286,Chencho Corleone,Solo,https://en.wikipedia.org/wiki/Chencho_Corleone,"Guayama, Puerto Rico","https://en.wikipedia.org/wiki/Guayama,_Puerto_Rico",17.97417,-66.11,OK
+287,Darell,Solo,https://en.wikipedia.org/wiki/Darell_(singer),Puerto Rico,https://en.wikipedia.org/wiki/Puerto_Rico,18.217,-66.5,OK
+288,Bon Jovi,Group,https://en.wikipedia.org/wiki/Bon_Jovi,"Sayreville, New Jersey, U.S.","https://en.wikipedia.org/wiki/Sayreville,_New_Jersey",40.4625,-74.325,OK
+289,The Killers,Group,https://en.wikipedia.org/wiki/The_Killers,"Las Vegas, Nevada, U.S.",https://en.wikipedia.org/wiki/Las_Vegas,36.16917,-115.14056,OK
+290,blink-182,Group,https://en.wikipedia.org/wiki/Blink-182,"Poway, California, U.S.","https://en.wikipedia.org/wiki/Poway,_California",32.97,-117.03861,OK
+291,Summer Walker,Solo,https://en.wikipedia.org/wiki/Summer_Walker,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+292,Jhené Aiko,Solo,https://en.wikipedia.org/wiki/Jhen%C3%A9_Aiko,"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+293,Kehlani,Solo,https://en.wikipedia.org/wiki/Kehlani,"Oakland, California, U.S.","https://en.wikipedia.org/wiki/Oakland,_California",37.80444,-122.27083,OK
+294,Clean Bandit,Group,https://en.wikipedia.org/wiki/Clean_Bandit,"Cambridge, England",https://en.wikipedia.org/wiki/Cambridge,52.205,0.1225,OK
+295,David Bowie,Solo,https://en.wikipedia.org/wiki/David_Bowie,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+296,U2,Group,https://en.wikipedia.org/wiki/U2,"Dublin, Ireland","https://en.wikipedia.org/wiki/Dublin,_Ireland",53.35,-6.26028,OK
+297,Aventura,Group,https://en.wikipedia.org/wiki/Aventura_(band),"The Bronx, New York",https://en.wikipedia.org/wiki/The_Bronx,40.83722,-73.88611,OK
+298,Foo Fighters,Group,https://en.wikipedia.org/wiki/Foo_Fighters,"Seattle, Washington, U.S.",https://en.wikipedia.org/wiki/Seattle,47.60389,-122.33,OK
+299,The 1975,Group,https://en.wikipedia.org/wiki/The_1975,"Wilmslow, Cheshire, England",https://en.wikipedia.org/wiki/Wilmslow,53.325,-2.239,OK
+300,Maria Becerra,Solo,https://en.wikipedia.org/wiki/Maria_Becerra,"Quilmes, Buenos Aires, Argentina",https://en.wikipedia.org/wiki/Quilmes,-34.71667,-58.26667,OK
+301,Plan B,Solo,https://en.wikipedia.org/wiki/Plan_B_(musician),"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+302,Steve Lacy,Solo,https://en.wikipedia.org/wiki/Steve_Lacy,"Compton, California, U.S.","https://en.wikipedia.org/wiki/Compton,_California",33.89667,-118.225,OK
+303,De La Ghetto,Solo,https://en.wikipedia.org/wiki/De_La_Ghetto,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+304,Troye Sivan,Solo,https://en.wikipedia.org/wiki/Troye_Sivan,"Johannesburg, South Africa",https://en.wikipedia.org/wiki/Johannesburg,-26.20444,28.04556,OK
+305,Conan Gray,Solo,https://en.wikipedia.org/wiki/Conan_Gray,"Lemon Grove, California, U.S.","https://en.wikipedia.org/wiki/Lemon_Grove,_California",32.74139,-117.03167,OK
+306,Ludacris,Solo,https://en.wikipedia.org/wiki/Ludacris,"Champaign, Illinois, U.S.","https://en.wikipedia.org/wiki/Champaign,_Illinois",40.1164,-88.2436,OK
+307,Burna Boy,Solo,https://en.wikipedia.org/wiki/Burna_Boy,"Port Harcourt, Rivers State, Nigeria",https://en.wikipedia.org/wiki/Port_Harcourt,4.82417,7.03361,OK
+308,Danny Ocean,Solo,https://en.wikipedia.org/wiki/Danny_Ocean_(singer),"Caracas, Venezuela",https://en.wikipedia.org/wiki/Caracas,10.50611,-66.91444,OK
+309,Meek Mill,Solo,https://en.wikipedia.org/wiki/Meek_Mill,"Philadelphia, Pennsylvania, U.S.",https://en.wikipedia.org/wiki/Philadelphia,39.9528,-75.1636,OK
+310,My Chemical Romance,Group,https://en.wikipedia.org/wiki/My_Chemical_Romance,"New Jersey, U.S.",https://en.wikipedia.org/wiki/New_Jersey,40.0,-74.5,OK
+311,Alessia Cara,Solo,https://en.wikipedia.org/wiki/Alessia_Cara,"Mississauga, Ontario, Canada",https://en.wikipedia.org/wiki/Mississauga,43.6,-79.65,OK
+312,Vishal-Shekhar,Group,https://en.wikipedia.org/wiki/Vishal-Shekhar,"Mumbai, Maharashtra, India",https://en.wikipedia.org/wiki/Mumbai,19.07611,72.8775,OK
+313,Paulo Londra,Solo,https://en.wikipedia.org/wiki/Paulo_Londra,"Córdoba, Argentina","https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Argentina",-31.417,-64.183,OK
+314,La Arrolladora Banda El Limón De Rene Camacho,Group,,,,,,Page not found
+315,Yeat,Solo,https://en.wikipedia.org/wiki/Yeat,"Irvine, California, U.S.","https://en.wikipedia.org/wiki/Irvine,_California",33.66944,-117.82306,OK
+316,Matheus & Kauan,Group,https://en.wikipedia.org/wiki/Matheus_%26_Kauan,"Itapuranga, Goiás",https://en.wikipedia.org/wiki/Itapuranga,-15.56194,-49.94889,OK
+317,Alok,Solo,https://en.wikipedia.org/wiki/Alok_(DJ),"Goiânia, Goiás, Brazil",https://en.wikipedia.org/wiki/Goi%C3%A2nia,-16.667,-49.25,OK
+318,Bring Me The Horizon,Group,https://en.wikipedia.org/wiki/Bring_Me_The_Horizon,"Sheffield, South Yorkshire, England",https://en.wikipedia.org/wiki/Sheffield,53.38083,-1.47028,OK
+319,Central Cee,Solo,https://en.wikipedia.org/wiki/Central_Cee,"Notting Hill, London, England",https://en.wikipedia.org/wiki/Notting_Hill,51.5096,-0.2043,OK
+320,League of Legends,Group,https://en.wikipedia.org/wiki/League_of_Legends,,,,,Birthplace/Origin missing
+321,Mac DeMarco,Solo,https://en.wikipedia.org/wiki/Mac_DeMarco,"Duncan, British Columbia, Canada","https://en.wikipedia.org/wiki/Duncan,_British_Columbia",48.7786,-123.7081,OK
+322,Benson Boone,Solo,https://en.wikipedia.org/wiki/Benson_Boone,"Monroe, Washington, U.S.","https://en.wikipedia.org/wiki/Monroe,_Washington",47.85778,-121.98833,OK
+323,Dalex,Solo,https://en.wikipedia.org/wiki/Dalex,"Philadelphia, Pennsylvania, U.S.",https://en.wikipedia.org/wiki/Philadelphia,39.9528,-75.1636,OK
+324,Nickelback,Group,https://en.wikipedia.org/wiki/Nickelback,"Hanna, Alberta, Canada","https://en.wikipedia.org/wiki/Hanna,_Alberta",51.63833,-111.94194,OK
+325,Marc Anthony,Solo,https://en.wikipedia.org/wiki/Marc_Anthony,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+326,Maná,Group,https://en.wikipedia.org/wiki/Man%C3%A1,"Guadalajara, Jalisco, Mexico",https://en.wikipedia.org/wiki/Guadalajara,20.67667,-103.3475,OK
+327,Led Zeppelin,Group,https://en.wikipedia.org/wiki/Led_Zeppelin,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+328,Måneskin,Group,https://en.wikipedia.org/wiki/M%C3%A5neskin,"Rome, Italy",https://en.wikipedia.org/wiki/Rome,41.89333,12.48278,OK
+329,Florida Georgia Line,Group,https://en.wikipedia.org/wiki/Florida_Georgia_Line,"Nashville, Tennessee, U.S.","https://en.wikipedia.org/wiki/Nashville,_Tennessee",36.16222,-86.77444,OK
+330,Luis Fonsi,Solo,https://en.wikipedia.org/wiki/Luis_Fonsi,"San Juan, Puerto Rico","https://en.wikipedia.org/wiki/San_Juan,_Puerto_Rico",18.40639,-66.06389,OK
+331,RAYE,Solo,https://en.wikipedia.org/wiki/RAYE,"Tooting, London, England",https://en.wikipedia.org/wiki/Tooting,51.428,-0.165,OK
+332,Neton Vega,Solo,https://en.wikipedia.org/wiki/Neton_Vega,"La Paz, Baja California Sur, Mexico","https://en.wikipedia.org/wiki/La_Paz,_Baja_California_Sur",24.14222,-110.31083,OK
+333,Gracie Abrams,Solo,https://en.wikipedia.org/wiki/Gracie_Abrams,"Los Angeles, California, U.S.","https://en.wikipedia.org/wiki/Los_Angeles,_California",34.05,-118.25,OK
+334,Timbaland,Solo,https://en.wikipedia.org/wiki/Timbaland,"Norfolk, Virginia, U.S.","https://en.wikipedia.org/wiki/Norfolk,_Virginia",36.84694,-76.28528,OK
+335,Jeremih,Solo,https://en.wikipedia.org/wiki/Jeremih,"Chicago, Illinois, U.S.",https://en.wikipedia.org/wiki/Chicago,41.88194,-87.62778,OK
+336,The Lumineers,Group,https://en.wikipedia.org/wiki/The_Lumineers,"Ramsey, New Jersey, U.S.","https://en.wikipedia.org/wiki/Ramsey,_New_Jersey",41.061325,-74.146996,OK
+337,Oscar Maydon,Solo,https://en.wikipedia.org/wiki/Oscar_Maydon,"Mexicali, Baja California, Mexico",https://en.wikipedia.org/wiki/Mexicali,32.66333,-115.46778,OK
+338,Anderson .Paak,Solo,https://en.wikipedia.org/wiki/Anderson_.Paak,"Oxnard, California, U.S.","https://en.wikipedia.org/wiki/Oxnard,_California",34.19139,-119.1825,OK
+339,Chase Atlantic,Group,https://en.wikipedia.org/wiki/Chase_Atlantic,"Cairns, Queensland, Australia",https://en.wikipedia.org/wiki/Cairns,-16.92,145.78,OK
+340,Julión Álvarez y su Norteño Banda,Group,https://en.wikipedia.org/wiki/Juli%C3%B3n_%C3%81lvarez_y_su_Norte%C3%B1o_Banda,"La Concordia, Chiapas, Mexico","https://en.wikipedia.org/wiki/La_Concordia,_Chiapas",16.117,-92.683,OK
+341,Prince Royce,Solo,https://en.wikipedia.org/wiki/Prince_Royce,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+342,Bastille,Group,https://en.wikipedia.org/wiki/Bastille_(band),"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+343,Sfera Ebbasta,Solo,https://en.wikipedia.org/wiki/Sfera_Ebbasta,"Sesto San Giovanni, Lombardy, Italy",https://en.wikipedia.org/wiki/Sesto_San_Giovanni,45.533,9.233,OK
+344,Florence + The Machine,Group,https://en.wikipedia.org/wiki/Florence_%2B_The_Machine,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+345,YG,Solo,https://en.wikipedia.org/wiki/YG_(rapper),"Compton, California, U.S.","https://en.wikipedia.org/wiki/Compton,_California",33.89667,-118.225,OK
+346,Alejandro Sanz,Solo,https://en.wikipedia.org/wiki/Alejandro_Sanz,"Madrid, Spain",https://en.wikipedia.org/wiki/Madrid,40.4169,-3.7033,OK
+347,Lil Tjay,Solo,https://en.wikipedia.org/wiki/Lil_Tjay,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+348,GIVĒON,Solo,https://en.wikipedia.org/wiki/GIV%C4%92ON,"Long Beach, California, U.S.","https://en.wikipedia.org/wiki/Long_Beach,_California",33.76833,-118.19556,OK
+349,Billy Joel,Solo,https://en.wikipedia.org/wiki/Billy_Joel,"Hicksville, New York, U.S.","https://en.wikipedia.org/wiki/Hicksville,_New_York",40.76333,-73.52333,OK
+350,Luke Bryan,Solo,https://en.wikipedia.org/wiki/Luke_Bryan,"Edison, Georgia, U.S.","https://en.wikipedia.org/wiki/Edison,_Georgia",31.56083,-84.73806,OK
+351,Muse,Group,https://en.wikipedia.org/wiki/Muse_(band),"Teignmouth, Devon, England",https://en.wikipedia.org/wiki/Teignmouth,50.5515,-3.4886,OK
+352,Jonas Blue,Solo,https://en.wikipedia.org/wiki/Jonas_Blue,"Essex, England",https://en.wikipedia.org/wiki/Essex,51.75,0.583,OK
+353,Teddy Swims,Solo,https://en.wikipedia.org/wiki/Teddy_Swims,"Conyers, Georgia, U.S.","https://en.wikipedia.org/wiki/Conyers,_Georgia",33.66639,-84.0075,OK
+354,Juanes,Solo,https://en.wikipedia.org/wiki/Juanes,"Medellín, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+355,Jennifer Lopez,Solo,https://en.wikipedia.org/wiki/Jennifer_Lopez,"New York City, U.S.","https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061,OK
+356,Cartel De Santa,Group,https://en.wikipedia.org/wiki/Cartel_De_Santa,"Santa Catarina, Nuevo León, Mexico","https://en.wikipedia.org/wiki/Santa_Catarina,_Nuevo_Le%C3%B3n",25.683,-100.45,OK
+357,T.I.,Solo,https://en.wikipedia.org/wiki/T.I.,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+358,Gabito Ballesteros,Solo,https://en.wikipedia.org/wiki/Gabito_Ballesteros,"Cumpas, Sonora, Mexico",https://en.wikipedia.org/wiki/Sonora,29.64611,-110.86889,OK
+359,El Alfa,Solo,https://en.wikipedia.org/wiki/El_Alfa,"Bajos de Haina, Dominican Republic",https://en.wikipedia.org/wiki/Bajos_de_Haina,18.417,-70.033,OK
+360,Alka Yagnik,Solo,https://en.wikipedia.org/wiki/Alka_Yagnik,"Kolkata, West Bengal, India",https://en.wikipedia.org/wiki/Kolkata,22.5675,88.37,OK
+361,Blessd,Solo,https://en.wikipedia.org/wiki/Blessd,"Itagüí, Antioquia, Colombia",https://en.wikipedia.org/wiki/Itag%C3%BC%C3%AD,6.167,-75.617,OK
+362,NATTI NATASHA,Solo,https://en.wikipedia.org/wiki/Natti_Natasha,"Santiago de los Caballeros, Dominican Republic",https://en.wikipedia.org/wiki/Santiago_de_los_Caballeros,19.45722,-70.68889,OK
+363,Bruce Springsteen,Solo,https://en.wikipedia.org/wiki/Bruce_Springsteen,"Long Branch, New Jersey, U.S.","https://en.wikipedia.org/wiki/Long_Branch,_New_Jersey",40.295372,-73.989899,OK
+364,Alfredo Olivas,Solo,https://en.wikipedia.org/wiki/Alfredo_Olivas,"Ciudad Obregón, Sonora, Mexico",https://en.wikipedia.org/wiki/Ciudad_Obreg%C3%B3n,27.49389,-109.93889,OK
+365,Jonas Brothers,Group,https://en.wikipedia.org/wiki/Jonas_Brothers,"Wyckoff, New Jersey, U.S.","https://en.wikipedia.org/wiki/Wyckoff,_New_Jersey",40.999093,-74.168849,OK
+366,Hans Zimmer,Solo,https://en.wikipedia.org/wiki/Hans_Zimmer,"Frankfurt, West Germany",https://en.wikipedia.org/wiki/Frankfurt,50.11056,8.68222,OK
+367,Julia Michaels,Solo,https://en.wikipedia.org/wiki/Julia_Michaels,"Davenport, Iowa, U.S.","https://en.wikipedia.org/wiki/Davenport,_Iowa",41.55682,-90.603948,OK
+368,Deftones,Group,https://en.wikipedia.org/wiki/Deftones,"Sacramento, California, U.S.","https://en.wikipedia.org/wiki/Sacramento,_California",38.58111,-121.49389,OK
+369,Clairo,Solo,https://en.wikipedia.org/wiki/Clairo,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+370,Whitney Houston,Solo,https://en.wikipedia.org/wiki/Whitney_Houston,"Newark, New Jersey, U.S.","https://en.wikipedia.org/wiki/Newark,_New_Jersey",40.7356,-74.1722,OK
+371,Tove Lo,Solo,https://en.wikipedia.org/wiki/Tove_Lo,"Helsingborg, Sweden",https://en.wikipedia.org/wiki/Helsingborg,56.05,12.717,OK
+372,DJ Luian,Solo,https://en.wikipedia.org/wiki/DJ_Luian,"Carolina, Puerto Rico","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico",18.40611,-65.96722,OK
+373,Amy Winehouse,Solo,https://en.wikipedia.org/wiki/Amy_Winehouse,"Southgate, London, England","https://en.wikipedia.org/wiki/Southgate,_London",51.6316,-0.1265,OK
+374,TV Girl,Group,https://en.wikipedia.org/wiki/TV_Girl,"San Diego, California, U.S.",https://en.wikipedia.org/wiki/San_Diego,32.715,-117.1625,OK
+375,Tanishk Bagchi,Solo,https://en.wikipedia.org/wiki/Tanishk_Bagchi,"Kolkata, West Bengal, India",https://en.wikipedia.org/wiki/Kolkata,22.5675,88.37,OK
+376,Dave,Solo,https://en.wikipedia.org/wiki/Dave_(rapper),"London, England",https://en.wikipedia.org/wiki/England,53.13,-1.38,OK
+377,Avril Lavigne,Solo,https://en.wikipedia.org/wiki/Avril_Lavigne,"Belleville, Ontario, Canada","https://en.wikipedia.org/wiki/Belleville,_Ontario",44.167,-77.383,OK
+378,Lost Frequencies,Solo,https://en.wikipedia.org/wiki/Lost_Frequencies,"Brussels, Belgium",https://en.wikipedia.org/wiki/City_of_Brussels,50.84667,4.3525,OK
+379,Kings of Leon,Group,https://en.wikipedia.org/wiki/Kings_of_Leon,"Mount Juliet, Tennessee, U.S.","https://en.wikipedia.org/wiki/Mount_Juliet,_Tennessee",36.20278,-86.51361,OK
+380,Joan Sebastian,Solo,https://en.wikipedia.org/wiki/Joan_Sebastian,"Juliantla, Guerrero, Mexico",https://en.wikipedia.org/wiki/Juliantla,18.317,-99.867,OK
+381,Alejandro Fernández,Solo,https://en.wikipedia.org/wiki/Alejandro_Fern%C3%A1ndez,"Guadalajara, Jalisco, Mexico",https://en.wikipedia.org/wiki/Guadalajara,20.67667,-103.3475,OK
+382,Glass Animals,Group,https://en.wikipedia.org/wiki/Glass_Animals,"Oxford, England",https://en.wikipedia.org/wiki/Oxford,51.75194,-1.25778,OK
+383,Sachin-Jigar,Group,https://en.wikipedia.org/wiki/Sachin-Jigar,"Mumbai, Maharashtra, India",https://en.wikipedia.org/wiki/Mumbai,19.07611,72.8775,OK
+384,Fetty Wap,Solo,https://en.wikipedia.org/wiki/Fetty_Wap,"Paterson, New Jersey, U.S.","https://en.wikipedia.org/wiki/Paterson,_New_Jersey",40.91667,-74.17222,OK
+385,NAV,Solo,https://en.wikipedia.org/wiki/Nav_(rapper),"Toronto, Ontario, Canada",https://en.wikipedia.org/wiki/Toronto,43.6525,-79.38167,OK
+386,Jack Johnson,Solo,https://en.wikipedia.org/wiki/Jack_Johnson_(singer),"North Shore, Oahu, Hawaii, U.S.",https://en.wikipedia.org/wiki/North_Shore_(Oahu),21.6197,-158.0856,OK
+387,SEVENTEEN,Group,https://en.wikipedia.org/wiki/SEVENTEEN,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+388,The Script,Group,https://en.wikipedia.org/wiki/The_Script,"Dublin, Ireland",https://en.wikipedia.org/wiki/Dublin,53.35,-6.26028,OK
+389,TINI,Solo,https://en.wikipedia.org/wiki/TINI,"Buenos Aires, Argentina",https://en.wikipedia.org/wiki/Buenos_Aires,-34.60389,-58.38139,OK
+390,Backstreet Boys,Group,https://en.wikipedia.org/wiki/Backstreet_Boys,"Orlando, Florida, U.S.","https://en.wikipedia.org/wiki/Orlando,_Florida",28.54222,-81.37917,OK
+391,Jimin,Solo,https://en.wikipedia.org/wiki/Jimin,"Busan, South Korea",https://en.wikipedia.org/wiki/Busan,35.18,129.075,OK
+392,Mambo Kingz,Group,,,,,,Page not found
+393,NLE Choppa,Solo,https://en.wikipedia.org/wiki/NLE_Choppa,"Memphis, Tennessee, U.S.","https://en.wikipedia.org/wiki/Memphis,_Tennessee",35.14611,-90.05194,OK
+394,GIMS,Solo,https://en.wikipedia.org/wiki/GIMS,"Kinshasa, DR Congo",https://en.wikipedia.org/wiki/Kinshasa,-4.32194,15.31194,OK
+395,Calibre 50,Group,https://en.wikipedia.org/wiki/Calibre_50,"Mazatlán, Sinaloa, Mexico",https://en.wikipedia.org/wiki/Mazatl%C3%A1n,23.217,-106.417,OK
+396,Chappell Roan,Solo,https://en.wikipedia.org/wiki/Chappell_Roan,"Willard, Missouri, U.S.","https://en.wikipedia.org/wiki/Willard,_Missouri",37.29444,-93.42333,OK
+397,Stevie Wonder,Solo,https://en.wikipedia.org/wiki/Stevie_Wonder,"Saginaw, Michigan, U.S.","https://en.wikipedia.org/wiki/Saginaw,_Michigan",43.42,-83.95,OK
+398,Juicy J,Solo,https://en.wikipedia.org/wiki/Juicy_J,"Memphis, Tennessee, U.S.","https://en.wikipedia.org/wiki/Memphis,_Tennessee",35.14611,-90.05194,OK
+399,Mark Ronson,Solo,https://en.wikipedia.org/wiki/Mark_Ronson,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+400,Kelly Clarkson,Solo,https://en.wikipedia.org/wiki/Kelly_Clarkson,"Fort Worth, Texas, U.S.","https://en.wikipedia.org/wiki/Fort_Worth,_Texas",32.75639,-97.3325,OK
+401,The Offspring,Group,https://en.wikipedia.org/wiki/The_Offspring,"Garden Grove, California, U.S.","https://en.wikipedia.org/wiki/Garden_Grove,_California",33.77889,-117.96028,OK
+402,Bonez MC,Solo,https://en.wikipedia.org/wiki/Bonez_MC,"Hamburg, West Germany",https://en.wikipedia.org/wiki/Hamburg,53.55,10.0,OK
+403,Bibi Blocksberg,Solo,https://en.wikipedia.org/wiki/Bibi_Blocksberg,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+404,Milo j,Solo,https://en.wikipedia.org/wiki/Milo_J,"Morón, Buenos Aires, Argentina","https://en.wikipedia.org/wiki/Mor%C3%B3n,_Buenos_Aires",-34.65,-58.617,OK
+405,Jay Wheeler,Solo,https://en.wikipedia.org/wiki/Jay_Wheeler,"Salinas, Puerto Rico","https://en.wikipedia.org/wiki/Salinas,_Puerto_Rico",17.977,-66.298,OK
+406,felix jaehn,Solo,https://en.wikipedia.org/wiki/Felix_Jaehn,"Hamburg, Germany",https://en.wikipedia.org/wiki/Hamburg,53.55,10.0,OK
+407,Niall Horan,Solo,https://en.wikipedia.org/wiki/Niall_Horan,"Mullingar, County Westmeath, Ireland",https://en.wikipedia.org/wiki/Mullingar,53.5224,-7.3378,OK
+408,6ix9ine,Solo,https://en.wikipedia.org/wiki/6ix9ine,"New York City, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+409,Nate Dogg,Solo,https://en.wikipedia.org/wiki/Nate_Dogg,"Clarksdale, Mississippi, U.S.","https://en.wikipedia.org/wiki/Clarksdale,_Mississippi",34.2,-90.567,OK
+410,Noriel,Solo,https://en.wikipedia.org/wiki/Noriel,"Hato Rey, Puerto Rico",https://en.wikipedia.org/wiki/Hato_Rey,18.4235,-66.0576,OK
+411,Vicente Fernández,Solo,https://en.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez,"Guadalajara, Jalisco, Mexico",https://en.wikipedia.org/wiki/Guadalajara,20.67667,-103.3475,OK
+412,Three Days Grace,Group,https://en.wikipedia.org/wiki/Three_Days_Grace,"Norwood, Ontario, Canada",https://en.wikipedia.org/wiki/Asphodel%E2%80%93Norwood,44.35306,-78.01833,OK
+413,Aerosmith,Group,https://en.wikipedia.org/wiki/Aerosmith,"Boston, Massachusetts, U.S.",https://en.wikipedia.org/wiki/Boston,42.36028,-71.05778,OK
+414,Bee Gees,Group,https://pt.wikipedia.org/wiki/Bee_Gees,"Brisbane, Queensland",https://pt.wikipedia.org/wiki/Brisbane,-27.46778,153.0278,OK
+415,Udit Narayan,Solo,https://en.wikipedia.org/wiki/Udit_Narayan,"Baisi, Supaul district, Bihar, India",https://en.wikipedia.org/wiki/Supaul_district,25.93,86.25,OK
+416,Piso 21,Group,https://en.wikipedia.org/wiki/Piso_21,"Medellín, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+417,Rod Wave,Solo,https://en.wikipedia.org/wiki/Rod_Wave,"St. Petersburg, Florida, U.S.","https://en.wikipedia.org/wiki/St._Petersburg,_Florida",27.82222,-82.67056,OK
+418,Vance Joy,Solo,https://en.wikipedia.org/wiki/Vance_Joy,"Melbourne, Victoria, Australia",https://en.wikipedia.org/wiki/Melbourne,-37.81417,144.96306,OK
+419,Bon Iver,Solo,https://en.wikipedia.org/wiki/Bon_Iver,"Eau Claire, Wisconsin, U.S.","https://en.wikipedia.org/wiki/Eau_Claire,_Wisconsin",44.817,-91.5,OK
+420,Eslabon Armado,Group,https://en.wikipedia.org/wiki/Eslabon_Armado,"Patterson, California, U.S.","https://en.wikipedia.org/wiki/Patterson,_California",37.47306,-121.13278,OK
+421,JENNIE,Solo,https://en.wikipedia.org/wiki/JENNIE,"Seongnam, Gyeonggi, South Korea",https://en.wikipedia.org/wiki/Seongnam,37.433,127.15,OK
+422,Russ,Solo,https://en.wikipedia.org/wiki/Russ_(rapper),"Secaucus, New Jersey, U.S.","https://en.wikipedia.org/wiki/Secaucus,_New_Jersey",40.781958,-74.067649,OK
+423,Rae Sremmurd,Group,https://en.wikipedia.org/wiki/Rae_Sremmurd,"Tupelo, Mississippi, U.S.","https://en.wikipedia.org/wiki/Tupelo,_Mississippi",34.25972,-88.72583,OK
+424,Jess Glynne,Solo,https://en.wikipedia.org/wiki/Jess_Glynne,"Hampstead, London, England",https://en.wikipedia.org/wiki/Hampstead,51.5541,-0.1744,OK
+425,The Smiths,Group,https://en.wikipedia.org/wiki/The_Smiths,"Manchester, England",https://en.wikipedia.org/wiki/Manchester,53.47944,-2.24528,OK
+426,Eagles,Group,https://en.wikipedia.org/wiki/Eagles_(band),"Los Angeles, California, U.S.",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+427,The Police,Group,https://en.wikipedia.org/wiki/The_Police,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+428,Phil Collins,Solo,https://en.wikipedia.org/wiki/Phil_Collins,"London, England","https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275,OK
+429,The Strokes,Group,https://en.wikipedia.org/wiki/The_Strokes,"New York City, New York, U.S.",https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061,OK
+430,Atif Aslam,Solo,https://en.wikipedia.org/wiki/Atif_Aslam,"Wazirabad, Punjab, Pakistan",https://en.wikipedia.org/wiki/Wazirabad,32.43528,74.11417,OK
+431,Ovy On The Drums,Solo,https://en.wikipedia.org/wiki/Ovy_On_The_Drums,"Medellín, Colombia",https://en.wikipedia.org/wiki/Medell%C3%ADn,6.23083,-75.59056,OK
+432,Olivia Dean,Solo,https://en.wikipedia.org/wiki/Olivia_Dean,"Tottenham, London, England",https://en.wikipedia.org/wiki/Tottenham,51.5975,-0.06806,OK
+433,Dire Straits,Group,https://en.wikipedia.org/wiki/Dire_Straits,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+434,NewJeans,Group,https://en.wikipedia.org/wiki/NewJeans,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+435,Avenged Sevenfold,Group,https://en.wikipedia.org/wiki/Avenged_Sevenfold,"Huntington Beach, California, U.S.","https://en.wikipedia.org/wiki/Huntington_Beach,_California",33.69278,-118.00028,OK
+436,Ricardo Arjona,Solo,https://en.wikipedia.org/wiki/Ricardo_Arjona,"Jocotenango, Guatemala",https://en.wikipedia.org/wiki/Jocotenango,14.58194,-90.74361,OK
+437,Los Ángeles Azules,Group,https://en.wikipedia.org/wiki/Los_%C3%81ngeles_Azules,"Iztapalapa, Mexico City, Mexico",https://en.wikipedia.org/wiki/Iztapalapa,19.35833,-99.09306,OK
+438,Rex Orange County,Solo,https://en.wikipedia.org/wiki/Rex_Orange_County,"Grayshott, England",https://en.wikipedia.org/wiki/Grayshott,51.11031,-0.75437,OK
+439,ScHoolboy Q,Solo,https://en.wikipedia.org/wiki/ScHoolboy_Q,"Wiesbaden, West Germany",https://en.wikipedia.org/wiki/Wiesbaden,50.0825,8.24,OK
+440,6LACK,Solo,https://en.wikipedia.org/wiki/6LACK,"Baltimore, Maryland, U.S.",https://en.wikipedia.org/wiki/Baltimore,39.28944,-76.61528,OK
+441,Disclosure,Group,https://en.wikipedia.org/wiki/Disclosure_(band),"Reigate, Surrey, England",https://en.wikipedia.org/wiki/Reigate,51.237,-0.206,OK
+442,Brytiago,Solo,https://en.wikipedia.org/wiki/Brytiago,"Carolina, Puerto Rico","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico",18.40611,-65.96722,OK
+443,Alesso,Solo,https://en.wikipedia.org/wiki/Alesso,"Stockholm, Sweden",https://en.wikipedia.org/wiki/Stockholm,59.32944,18.06861,OK
+444,RAF Camora,Solo,https://en.wikipedia.org/wiki/RAF_Camora,"Vevey, Switzerland",https://en.wikipedia.org/wiki/Vevey,46.467,6.85,OK
+445,Nelly,Solo,https://en.wikipedia.org/wiki/Nelly,"Austin, Texas, U.S.","https://en.wikipedia.org/wiki/Austin,_Texas",30.26722,-97.74306,OK
+446,Mumford & Sons,Group,https://en.wikipedia.org/wiki/Mumford_%26_Sons,"London, England",https://en.wikipedia.org/wiki/London,51.50722,-0.1275,OK
+447,Kumaar,Solo,https://en.wikipedia.org/wiki/Kumaar,Rakesh Kumar,,,,"Location found, coordinates missing"
+448,Pearl Jam,Group,https://en.wikipedia.org/wiki/Pearl_Jam,"Seattle, Washington, U.S.",https://en.wikipedia.org/wiki/Seattle,47.60389,-122.33,OK
+449,Zion,Solo,https://en.wikipedia.org/wiki/Zion_(singer),"Carolina, Puerto Rico","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico",18.40611,-65.96722,OK
+450,Ryan Castro,Solo,https://en.wikipedia.org/wiki/Ryan_Castro,"Bello, Antioquia, Colombia","https://en.wikipedia.org/wiki/Bello,_Antioquia",6.333,-75.567,OK
+451,Nelly Furtado,Solo,https://en.wikipedia.org/wiki/Nelly_Furtado,"Victoria, British Columbia, Canada","https://en.wikipedia.org/wiki/Victoria,_British_Columbia",48.42833,-123.36472,OK
+452,Wesley Safadão,Solo,https://en.wikipedia.org/wiki/Wesley_Safad%C3%A3o,"Fortaleza, Ceará, Brazil",https://en.wikipedia.org/wiki/Fortaleza,-3.7275,-38.5275,OK
+453,Disturbed,Group,https://en.wikipedia.org/wiki/Disturbed,"Chicago, Illinois, U.S.","https://en.wikipedia.org/wiki/Chicago,_Illinois",41.88194,-87.62778,OK
+454,H.E.R.,Solo,https://en.wikipedia.org/wiki/H.E.R.,"Vallejo, California, U.S.","https://en.wikipedia.org/wiki/Vallejo,_California",38.11306,-122.23583,OK
+455,Rita Ora,Solo,https://en.wikipedia.org/wiki/Rita_Ora,"Pristina, SFR Yugoslavia (now Kosovo )",https://en.wikipedia.org/wiki/Pristina,42.66667,21.16667,OK
+456,Kevin Gates,Solo,https://en.wikipedia.org/wiki/Kevin_Gates,"Baton Rouge, Louisiana, U.S.","https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana",30.4475,-91.17861,OK
+457,beabadoobee,Solo,https://en.wikipedia.org/wiki/Beabadoobee,"Iloilo City, Philippines",https://en.wikipedia.org/wiki/Iloilo_City,10.7,122.57,OK
+458,Karan Aujla,Solo,https://en.wikipedia.org/wiki/Karan_Aujla,"Ludhiana district, Punjab, India",https://en.wikipedia.org/wiki/Ludhiana_district,30.883,75.85,OK
+459,Céline Dion,Solo,https://en.wikipedia.org/wiki/C%C3%A9line_Dion,"Charlemagne, Quebec, Canada","https://en.wikipedia.org/wiki/Charlemagne,_Quebec",45.717,-73.483,OK
+460,Bryan Adams,Solo,https://en.wikipedia.org/wiki/Bryan_Adams,"Kingston, Ontario, Canada","https://en.wikipedia.org/wiki/Kingston,_Ontario",44.23056,-76.48111,OK
+461,ENHYPEN,Group,https://en.wikipedia.org/wiki/ENHYPEN,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+462,Dominic Fike,Solo,https://en.wikipedia.org/wiki/Dominic_Fike,"Naples, Florida, U.S.","https://en.wikipedia.org/wiki/Naples,_Florida",26.13611,-81.79444,OK
+463,Ana Castela,Solo,https://en.wikipedia.org/wiki/Ana_Castela,"Amambai, Mato Grosso do Sul, Brazil",https://en.wikipedia.org/wiki/Amambai,-23.10389,-55.22583,OK
+464,LANY,Group,https://en.wikipedia.org/wiki/LANY,"Nashville, Tennessee, U.S.",https://en.wikipedia.org/wiki/Nashville,36.16222,-86.77444,OK
+465,Johnny Cash,Solo,https://en.wikipedia.org/wiki/Johnny_Cash,"Kingsland, Arkansas, U.S.","https://en.wikipedia.org/wiki/Kingsland,_Arkansas",33.87,-92.27917,OK
+466,B.o.B,Solo,https://en.wikipedia.org/wiki/B.o.B,"Winston-Salem, North Carolina, U.S.","https://en.wikipedia.org/wiki/Winston-Salem,_North_Carolina",36.10278,-80.26083,OK
+467,Jason Aldean,Solo,https://en.wikipedia.org/wiki/Jason_Aldean,"Macon, Georgia, U.S.","https://en.wikipedia.org/wiki/Macon,_Georgia",32.83472,-83.65167,OK
+468,Luan Santana,Solo,https://en.wikipedia.org/wiki/Luan_Santana,"Campo Grande, Mato Grosso do Sul, Brazil",https://en.wikipedia.org/wiki/Campo_Grande,-20.48389,-54.615,OK
+469,KHEA,Solo,https://en.wikipedia.org/wiki/Khea,"Virreyes, Buenos Aires, Argentina","https://en.wikipedia.org/wiki/Virreyes,_Buenos_Aires",-34.45,-58.533,OK
+470,Maiara & Maraisa,Group,https://en.wikipedia.org/wiki/Maiara_%26_Maraisa,"São José dos Quatro Marcos, Mato Grosso, Brazil",https://en.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_dos_Quatro_Marcos,-15.6208,-58.1758,OK
+471,Mc IG,Solo,https://en.wikipedia.org/wiki/MC_IG,"São Paulo, Brazil",https://en.wikipedia.org/wiki/S%C3%A3o_Paulo,-23.55,-46.633,OK
+472,Tiago PZK,Solo,https://en.wikipedia.org/wiki/Tiago_PZK,"Monte Grande, Buenos Aires, Argentina",https://en.wikipedia.org/wiki/Monte_Grande,-34.827194,-58.462028,OK
+473,Tom Odell,Solo,https://en.wikipedia.org/wiki/Tom_Odell,"Chichester, West Sussex, England",https://en.wikipedia.org/wiki/Chichester,50.8365,-0.7792,OK
+474,Macklemore & Ryan Lewis,Group,https://en.wikipedia.org/wiki/Macklemore_%26_Ryan_Lewis,"Seattle, Washington, U.S.",https://en.wikipedia.org/wiki/Seattle,47.60389,-122.33,OK
+475,Thomas Rhett,Solo,https://en.wikipedia.org/wiki/Thomas_Rhett,"Valdosta, Georgia, U.S.","https://en.wikipedia.org/wiki/Valdosta,_Georgia",30.84667,-83.28306,OK
+476,MØ,Solo,https://en.wikipedia.org/wiki/M%C3%98,"Ubberud, Odense, Denmark",https://en.wikipedia.org/wiki/Ubberud,55.39694,10.25583,OK
+477,Five Finger Death Punch,Group,https://en.wikipedia.org/wiki/Five_Finger_Death_Punch,"Las Vegas, Nevada, U.S.",https://en.wikipedia.org/wiki/Las_Vegas,36.16917,-115.14056,OK
+478,Kane Brown,Solo,https://en.wikipedia.org/wiki/Kane_Brown,"Chattanooga, Tennessee, U.S.","https://en.wikipedia.org/wiki/Chattanooga,_Tennessee",35.04583,-85.30944,OK
+479,Laufey,Solo,https://en.wikipedia.org/wiki/Laufey_(singer),"Reykjavík, Iceland",https://en.wikipedia.org/wiki/Reykjav%C3%ADk,64.14583,-21.9425,OK
+480,Grupo Menos É Mais,Group,https://en.wikipedia.org/wiki/Grupo_Menos_%C3%A9_Mais,"Gama, Federal District, Brazil","https://en.wikipedia.org/wiki/Gama,_Federal_District",-16.01944,-48.06694,OK
+481,Nicki Nicole,Solo,https://en.wikipedia.org/wiki/Nicki_Nicole,"Rosario, Santa Fe, Argentina",https://en.wikipedia.org/wiki/Rosario,-32.9575,-60.63944,OK
+482,Moneybagg Yo,Solo,https://en.wikipedia.org/wiki/Moneybagg_Yo,"Memphis, Tennessee, U.S.","https://en.wikipedia.org/wiki/Memphis,_Tennessee",35.14611,-90.05194,OK
+483,Magenta,Solo,https://en.wikipedia.org/wiki/Magenta,,,,,Birthplace/Origin missing
+484,Ryan Lewis,Solo,https://en.wikipedia.org/wiki/Ryan_Lewis,"Spokane, Washington, U.S.","https://en.wikipedia.org/wiki/Spokane,_Washington",47.65889,-117.425,OK
+485,Morad,Solo,https://en.wikipedia.org/wiki/Morad_(rapper),"L'Hospitalet de Llobregat, Catalonia, Spain",https://en.wikipedia.org/wiki/L'Hospitalet_de_Llobregat,41.35972,2.1,OK
+486,Calum Scott,Solo,https://en.wikipedia.org/wiki/Calum_Scott,"Beverley, East Riding of Yorkshire, England",https://en.wikipedia.org/wiki/Beverley,53.84361,-0.43,OK
+487,TOMORROW X TOGETHER,Group,https://en.wikipedia.org/wiki/Tomorrow_X_Together,"Seoul, South Korea",https://en.wikipedia.org/wiki/Seoul,37.56,126.99,OK
+488,Grupo Marca Registrada,Group,https://en.wikipedia.org/wiki/Grupo_Marca_Registrada,"Culiacán, Sinaloa, Mexico",https://en.wikipedia.org/wiki/Culiac%C3%A1n,24.80694,-107.39389,OK
+489,benny blanco,Solo,https://en.wikipedia.org/wiki/Benny_blanco,"Reston, Virginia, U.S.","https://en.wikipedia.org/wiki/Reston,_Virginia",38.95889,-77.35861,OK
+490,JID,Solo,https://en.wikipedia.org/wiki/JID,"Atlanta, Georgia, U.S.",https://en.wikipedia.org/wiki/Atlanta,33.74889,-84.39,OK
+491,YNW Melly,Solo,https://en.wikipedia.org/wiki/YNW_Melly,"Gifford, Florida, U.S.","https://en.wikipedia.org/wiki/Gifford,_Florida",27.67556,-80.42528,OK
+493,Los Temerarios,Group,https://en.wikipedia.org/wiki/Los_Temerarios,"Fresnillo, Zacatecas, Mexico","https://en.wikipedia.org/wiki/Fresnillo,_Zacatecas",23.175,-102.8675,OK
+492,Juan Gabriel,Solo,https://en.wikipedia.org/wiki/Juan_Gabriel,"Parácuaro, Michoacán, Mexico",https://en.wikipedia.org/wiki/Par%C3%A1cuaro,19.14667,-102.21944,OK
+494,Jason Mraz,Solo,https://en.wikipedia.org/wiki/Jason_Mraz,"Mechanicsville, Virginia, U.S.","https://en.wikipedia.org/wiki/Mechanicsville,_Virginia",37.60389,-77.37222,OK
+495,The Cure,Group,https://en.wikipedia.org/wiki/The_Cure,"Crawley, West Sussex, England",https://en.wikipedia.org/wiki/Crawley,51.10917,-0.18722,OK
+496,The Marías,Group,https://en.wikipedia.org/wiki/The_Mar%C3%ADas,"Los Angeles, California, US",https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25,OK
+497,Limp Bizkit,Group,https://en.wikipedia.org/wiki/Limp_Bizkit,"Jacksonville, Florida, U.S.","https://en.wikipedia.org/wiki/Jacksonville,_Florida",30.32611,-81.65806,OK
+498,Korn,Group,https://en.wikipedia.org/wiki/Korn,"Bakersfield, California, U.S.","https://en.wikipedia.org/wiki/Bakersfield,_California",35.3733,-119.0189,OK
+499,Omar Courtz,Solo,https://en.wikipedia.org/wiki/Omar_Courtz,"Carolina, Puerto Rico","https://en.wikipedia.org/wiki/Carolina,_Puerto_Rico",18.40611,-65.96722,OK

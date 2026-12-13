@@ -5,6 +5,7 @@ numpy
 matplotlib
 seaborn
 plotly
+nbformat
 folium
 requests
 beautifulsoup4
