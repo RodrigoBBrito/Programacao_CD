@@ -6,11 +6,8 @@ matplotlib
 seaborn
 plotly
 nbformat
-folium
 requests
 beautifulsoup4
-lxml
-geopy
 scikit-learn
 shap
 scipy

@@ -15,7 +15,7 @@ DEADLINES & KEY RULES
 ======================================================================
 MEMBER 1 - Data Cleaning, Quality Audit & Core Questions (4.1 Q1-Q3 + Repo Setup)
 ======================================================================
-Name: _______________________   Student Number: ____________
+Name: Martim Carmo              Student Number: 20251305
 
 Responsibilities:
 1. Data Wrangling & Quality Audit (4.1 Q1):
@@ -39,7 +39,7 @@ Responsibilities:
 ======================================================================
 MEMBER 2 - Deep EDA, Collaboration & Career Insights + Feature Engineering (4.1 Q4-Q5 + 4.3 Prep)
 ======================================================================
-Name: _______________________   Student Number: ____________
+Name: Rodrigo Calado            Student Number: 20251277
 
 Responsibilities:
 1. Analytical Questions (4.1 Q4):
@@ -60,7 +60,7 @@ Responsibilities:
 ======================================================================
 MEMBER 3 - Wikipedia Web Scraping & Interactive World Maps (4.2 Full Advanced Topic)
 ======================================================================
-Name: _______________________   Student Number: ____________
+Name: Tomás Vidal               Student Number: 20251286
 
 Responsibilities:
 1. Wikipedia Web Scraping (4.2.1):
@@ -85,7 +85,7 @@ Responsibilities:
 ======================================================================
 MEMBER 4 - Data Science in Action, Final Notebook Integration & Presentation Lead (4.3 + Deliverables)
 ======================================================================
-Name: _______________________   Student Number: ____________
+Name: Rodrigo Brito             Student Number: 20251332
 
 Responsibilities:
 1. Data Science in Action (4.3):
@@ -124,13 +124,3 @@ SUGGESTED TIMELINE
 - Dec 17-19: Member 4 integrates everything into GroupXX_PDS_2627.ipynb; full team QA review.
 - Dec 20-21: Final start-to-finish run and submission of GroupXX_PDS_2627.zip before Dec 21, 18:00.
 - Pre-Defense: Submit presentation 2 days before defense and run full team Q&A rehearsal.
-
-
-pessoa 1 - Carmo
-pessoa 2 - Calado
-pessoa 3 - Carolina
-pessoa 4 - Brito
-
-
-
-carolina tem ....
